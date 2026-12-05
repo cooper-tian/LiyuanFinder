@@ -1,0 +1,1809 @@
+{
+  "data_label": "荔园寻物通 校园空间距离图（课程演示用；节点为公开资料可核实的真实建筑，距离以估算为主）",
+  "graph_kind": "real_nodes_hybrid_distance",
+  "version": "1.0",
+  "updated_at": "2026-11-28",
+  "is_undirected": true,
+  "lambda_default": 300,
+  "require_verified_distance_default": false,
+  "node_count": 78,
+  "edge_count": 110,
+  "verified_edge_count": 1,
+  "simulation_notice": "本图共 110 条边，其中仅 1 条（四方楼—启明楼）的距离来自地图路径规划结果；其余边只保证“是否存在相邻/路径关系”有公开资料依据，距离一律为按相对方位与校园尺度推算的估算值（误差约 ±40%），不得当作实测步行距离引用，也不得对外表述为学校官方数据。估算距离仅用于地点相似度的相对衰减比较。",
+  "topology_basis": "连边依据：深圳大学官方微信公众号《走，去深大》交通指引与校园图注、深圳大学法学院《深大生活指南》、读特新闻《荔园建筑》、深圳大学图书馆官网、深圳大学继续教育学院官网课程表说明；具体见每条边的 source_note。",
+  "distance_policy": "distance_verified=true 表示有公开导航/地图路径数据支撑；false 表示估算。路径查询结果会返回 verified_ratio 与 estimated 标记，调用方不得把估算距离展示为精确距离。",
+  "cross_campus_note": "粤海校区与丽湖校区实际相距约 15 公里且分属不同片区，图中不设跨校区连边；跨校区一律视为不可达，地点相似度记 0。",
+  "sources": [
+    {
+      "name": "深圳大学官方微信公众号《走，去深大！最新入校参观指南》",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3MDA1MjU5Ng==&mid=2652717917&idx=1&sn=e87404b893a01745710497b6ba6825d9",
+      "accessed": "2026-11-28"
+    },
+    {
+      "name": "深圳大学法学院《深大生活指南》",
+      "url": "https://law.szu.edu.cn/info/1724/30698.htm",
+      "accessed": "2026-11-28"
+    },
+    {
+      "name": "读特新闻《荔园建筑｜俯瞰丽湖，惊现“北斗七星”？》",
+      "url": "https://www.dutenews.com/cmdetail/389367",
+      "accessed": "2026-11-28"
+    },
+    {
+      "name": "深圳大学图书馆官网《图书馆简介》《平面布局》",
+      "url": "https://www.lib.szu.edu.cn/node/3406",
+      "accessed": "2026-11-28"
+    },
+    {
+      "name": "深圳大学继续教育学院官网课程表说明（教室与楼栋对应）",
+      "url": "https://cce.szu.edu.cn/info/1028/8452.htm",
+      "accessed": "2026-11-28"
+    },
+    {
+      "name": "腾讯地图路径规划：深圳大学丽湖校区四方楼→启明楼（步行）",
+      "url": "https://map.qq.com/",
+      "accessed": "2026-11-28"
+    },
+    {
+      "name": "维基百科镜像站点“深圳大学丽湖校区”（仅用于桥名与二期宿舍名，标为待核）",
+      "url": "https://ipfs.io/ipfs/bafybeichypzjch6uuo5pe6btkctcusdwvp77xidgbh5kc2ipowvuaexhiq/wiki/",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "nodes": [
+    {
+      "name": "汇典楼",
+      "campus": "粤海校区",
+      "zone": "图书馆区",
+      "building_id": "YH-Z01-B01",
+      "aliases": [
+        "北馆",
+        "图书馆北馆",
+        "北图",
+        "图书馆",
+        "校图书馆",
+        "图书馆总馆"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "汇智楼",
+      "campus": "粤海校区",
+      "zone": "图书馆区",
+      "building_id": "YH-Z01-B02",
+      "aliases": [
+        "南馆",
+        "图书馆南馆",
+        "南图"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "汇文楼",
+      "campus": "粤海校区",
+      "zone": "教学区",
+      "building_id": "YH-Z02-B01",
+      "aliases": [
+        "文科楼"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "汇紫楼",
+      "campus": "粤海校区",
+      "zone": "教学区",
+      "building_id": "YH-Z02-B02",
+      "aliases": [
+        "教学楼"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "汇星楼",
+      "campus": "粤海校区",
+      "zone": "教学区",
+      "building_id": "YH-Z02-B03",
+      "aliases": [
+        "科技楼"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "汇元楼",
+      "campus": "粤海校区",
+      "zone": "教学区",
+      "building_id": "YH-Z02-B04",
+      "aliases": [
+        "行政楼"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "汇德楼",
+      "campus": "粤海校区",
+      "zone": "教学区",
+      "building_id": "YH-Z02-B05",
+      "aliases": [
+        "师范学院",
+        "师范学院楼"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "致理楼",
+      "campus": "粤海校区",
+      "zone": "教学区",
+      "building_id": "YH-Z02-B07",
+      "aliases": [
+        "理工楼",
+        "致理楼"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "致信楼",
+      "campus": "粤海校区",
+      "zone": "教学区",
+      "building_id": "YH-Z02-B08",
+      "aliases": [
+        "致信楼"
+      ],
+      "position_verified": false,
+      "isolated": true,
+      "isolated_reason": "仅有名称依据、位置未核实，为保持图的诚实性不予连边（演示“不可达”）"
+    },
+    {
+      "name": "聚翰斋",
+      "campus": "粤海校区",
+      "zone": "学生生活区",
+      "building_id": "YH-Z03-B01",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "乔梧阁",
+      "campus": "粤海校区",
+      "zone": "学生生活区",
+      "building_id": "YH-Z03-B02",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "朝夕楼",
+      "campus": "粤海校区",
+      "zone": "学生生活区",
+      "building_id": "YH-Z03-B03",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "石头坞",
+      "campus": "粤海校区",
+      "zone": "学生生活区",
+      "building_id": "YH-Z03-B04",
+      "aliases": [
+        "学生活动中心"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "西苑宿舍区",
+      "campus": "粤海校区",
+      "zone": "学生生活区",
+      "building_id": "YH-Z03-B05",
+      "aliases": [
+        "西苑",
+        "西苑宿舍"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "南区宿舍",
+      "campus": "粤海校区",
+      "zone": "学生生活区",
+      "building_id": "YH-Z03-B06",
+      "aliases": [
+        "南区学生宿舍"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "听山餐厅",
+      "campus": "粤海校区",
+      "zone": "餐饮区",
+      "building_id": "YH-Z04-B02",
+      "aliases": [
+        "听山食堂"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "凯风餐厅",
+      "campus": "粤海校区",
+      "zone": "餐饮区",
+      "building_id": "YH-Z04-B03",
+      "aliases": [
+        "新西南餐厅",
+        "西南餐厅"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "荔山餐厅",
+      "campus": "粤海校区",
+      "zone": "餐饮区",
+      "building_id": "YH-Z04-B04",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "听荔餐厅",
+      "campus": "粤海校区",
+      "zone": "餐饮区",
+      "building_id": "YH-Z04-B05",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "元平体育馆",
+      "campus": "粤海校区",
+      "zone": "运动区",
+      "building_id": "YH-Z05-B01",
+      "aliases": [
+        "体育馆"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "田径运动场",
+      "campus": "粤海校区",
+      "zone": "运动区",
+      "building_id": "YH-Z05-B02",
+      "aliases": [
+        "运动场",
+        "操场",
+        "足球场"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "游泳馆",
+      "campus": "粤海校区",
+      "zone": "运动区",
+      "building_id": "YH-Z05-B03",
+      "aliases": [
+        "游泳池"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "元平体育场",
+      "campus": "粤海校区",
+      "zone": "运动区",
+      "building_id": "YH-Z05-B04",
+      "aliases": [
+        "元平运动场"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "高尔夫球场",
+      "campus": "粤海校区",
+      "zone": "运动区",
+      "building_id": "YH-Z05-B05",
+      "aliases": [
+        "高尔夫练习场"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "小球馆",
+      "campus": "粤海校区",
+      "zone": "运动区",
+      "building_id": "YH-Z05-B06",
+      "aliases": [],
+      "position_verified": true
+    },
+    {
+      "name": "文山湖",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B01",
+      "aliases": [],
+      "position_verified": true
+    },
+    {
+      "name": "杜鹃山",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B02",
+      "aliases": [],
+      "position_verified": true
+    },
+    {
+      "name": "时光广场",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B03",
+      "aliases": [
+        "正门广场"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "天人广场",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B04",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "致艺楼",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B05",
+      "aliases": [
+        "洞洞楼"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "校医院",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B06",
+      "aliases": [
+        "医务室"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "演会中心",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B07",
+      "aliases": [
+        "演会厅"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "档案馆",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B08",
+      "aliases": [],
+      "position_verified": true
+    },
+    {
+      "name": "星空广场",
+      "campus": "粤海校区",
+      "zone": "景观与公共区",
+      "building_id": "YH-Z06-B09",
+      "aliases": [],
+      "position_verified": true
+    },
+    {
+      "name": "立德门",
+      "campus": "粤海校区",
+      "zone": "校门区",
+      "building_id": "YH-Z07-B01",
+      "aliases": [
+        "正门"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "立功门",
+      "campus": "粤海校区",
+      "zone": "校门区",
+      "building_id": "YH-Z07-B02",
+      "aliases": [
+        "北门"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "立言门",
+      "campus": "粤海校区",
+      "zone": "校门区",
+      "building_id": "YH-Z07-B03",
+      "aliases": [
+        "南门"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "立业门",
+      "campus": "粤海校区",
+      "zone": "校门区",
+      "building_id": "YH-Z07-B04",
+      "aliases": [],
+      "position_verified": true
+    },
+    {
+      "name": "致远门",
+      "campus": "粤海校区",
+      "zone": "校门区",
+      "building_id": "YH-Z07-B05",
+      "aliases": [],
+      "position_verified": true
+    },
+    {
+      "name": "启明楼",
+      "campus": "丽湖校区",
+      "zone": "图书馆区",
+      "building_id": "LH-Z01-B01",
+      "aliases": [
+        "中央图书馆",
+        "丽湖图书馆",
+        "丽湖馆",
+        "图书馆"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "一期图书馆",
+      "campus": "丽湖校区",
+      "zone": "图书馆区",
+      "building_id": "LH-Z01-B02",
+      "aliases": [
+        "丽湖一期图书馆",
+        "老图书馆"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "四方楼",
+      "campus": "丽湖校区",
+      "zone": "教学科研区",
+      "building_id": "LH-Z02-B01",
+      "aliases": [
+        "教学楼"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "明德楼",
+      "campus": "丽湖校区",
+      "zone": "教学科研区",
+      "building_id": "LH-Z02-B02",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "明理楼",
+      "campus": "丽湖校区",
+      "zone": "教学科研区",
+      "building_id": "LH-Z02-B03",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "明律楼",
+      "campus": "丽湖校区",
+      "zone": "教学科研区",
+      "building_id": "LH-Z02-B04",
+      "aliases": [
+        "法学院",
+        "法学院楼"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "守信楼",
+      "campus": "丽湖校区",
+      "zone": "教学科研区",
+      "building_id": "LH-Z02-B05",
+      "aliases": [
+        "化环学院楼"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "守璞楼",
+      "campus": "丽湖校区",
+      "zone": "教学科研区",
+      "building_id": "LH-Z02-B06",
+      "aliases": [
+        "材料学院楼"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "风信子",
+      "campus": "丽湖校区",
+      "zone": "一期生活区",
+      "building_id": "LH-Z03-B01",
+      "aliases": [
+        "风信子宿舍"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "山楂树",
+      "campus": "丽湖校区",
+      "zone": "一期生活区",
+      "building_id": "LH-Z03-B02",
+      "aliases": [
+        "山楂树宿舍"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "胡杨林",
+      "campus": "丽湖校区",
+      "zone": "一期生活区",
+      "building_id": "LH-Z03-B03",
+      "aliases": [
+        "胡杨林宿舍"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "采葛餐厅",
+      "campus": "丽湖校区",
+      "zone": "一期生活区",
+      "building_id": "LH-Z03-B04",
+      "aliases": [
+        "采葛食堂"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "采薇餐厅",
+      "campus": "丽湖校区",
+      "zone": "一期生活区",
+      "building_id": "LH-Z03-B05",
+      "aliases": [
+        "采薇食堂"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "守正楼",
+      "campus": "丽湖校区",
+      "zone": "二期生活区",
+      "building_id": "LH-Z04-B01",
+      "aliases": [
+        "守正楼A座",
+        "守正楼B座"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "冬青树",
+      "campus": "丽湖校区",
+      "zone": "二期生活区",
+      "building_id": "LH-Z04-B02",
+      "aliases": [
+        "冬青树学生公寓"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "梧桐树",
+      "campus": "丽湖校区",
+      "zone": "二期生活区",
+      "building_id": "LH-Z04-B03",
+      "aliases": [
+        "梧桐树宿舍"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "伐木餐厅",
+      "campus": "丽湖校区",
+      "zone": "二期生活区",
+      "building_id": "LH-Z04-B04",
+      "aliases": [
+        "伐木食堂"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "伐檀餐厅",
+      "campus": "丽湖校区",
+      "zone": "二期生活区",
+      "building_id": "LH-Z04-B05",
+      "aliases": [
+        "伐檀食堂"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "至畅体育馆",
+      "campus": "丽湖校区",
+      "zone": "运动区",
+      "building_id": "LH-Z05-B01",
+      "aliases": [
+        "体育馆",
+        "丽湖体育馆"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "至快体育场",
+      "campus": "丽湖校区",
+      "zone": "运动区",
+      "building_id": "LH-Z05-B02",
+      "aliases": [
+        "体育场",
+        "操场",
+        "足球场"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "风雨操场",
+      "campus": "丽湖校区",
+      "zone": "运动区",
+      "building_id": "LH-Z05-B03",
+      "aliases": [
+        "风雨球场"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "游泳池",
+      "campus": "丽湖校区",
+      "zone": "运动区",
+      "building_id": "LH-Z05-B04",
+      "aliases": [
+        "南鱼游泳馆",
+        "游泳馆"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "三角梅",
+      "campus": "丽湖校区",
+      "zone": "公共服务区",
+      "building_id": "LH-Z06-B01",
+      "aliases": [
+        "客服中心"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "医务室",
+      "campus": "丽湖校区",
+      "zone": "公共服务区",
+      "building_id": "LH-Z06-B02",
+      "aliases": [
+        "校医院",
+        "丽湖医务室"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "文汇礼堂",
+      "campus": "丽湖校区",
+      "zone": "公共服务区",
+      "building_id": "LH-Z06-B03",
+      "aliases": [
+        "会议中心"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "文韬楼",
+      "campus": "丽湖校区",
+      "zone": "公共服务区",
+      "building_id": "LH-Z06-B04",
+      "aliases": [
+        "学术交流中心"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "至月岭",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B01",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "洗星湾",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B02",
+      "aliases": [
+        "人工湖"
+      ],
+      "position_verified": false
+    },
+    {
+      "name": "厚德广场",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B03",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "进德广场",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B04",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "修业广场",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B05",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "上弦桥",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B07",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "下弦桥",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B08",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "和弦桥",
+      "campus": "丽湖校区",
+      "zone": "景观与公共区",
+      "building_id": "LH-Z07-B09",
+      "aliases": [],
+      "position_verified": false
+    },
+    {
+      "name": "惟新门",
+      "campus": "丽湖校区",
+      "zone": "校门区",
+      "building_id": "LH-Z08-B01",
+      "aliases": [
+        "正门"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "惟文门",
+      "campus": "丽湖校区",
+      "zone": "校门区",
+      "building_id": "LH-Z08-B02",
+      "aliases": [
+        "北门"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "惟理门",
+      "campus": "丽湖校区",
+      "zone": "校门区",
+      "building_id": "LH-Z08-B03",
+      "aliases": [
+        "南门"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "惟艺门",
+      "campus": "丽湖校区",
+      "zone": "校门区",
+      "building_id": "LH-Z08-B04",
+      "aliases": [
+        "东门"
+      ],
+      "position_verified": true
+    },
+    {
+      "name": "惟品门",
+      "campus": "丽湖校区",
+      "zone": "校门区",
+      "building_id": "LH-Z08-B05",
+      "aliases": [
+        "西门"
+      ],
+      "position_verified": true
+    }
+  ],
+  "edges": [
+    {
+      "campus": "粤海校区",
+      "a": "立德门",
+      "b": "时光广场",
+      "distance_m": 100,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "正门与正门广场相邻（时光广场别称正门广场）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立德门",
+      "b": "立言门",
+      "distance_m": 900,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "南海大道一侧南北两门，沿校园东侧边界"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立德门",
+      "b": "立业门",
+      "distance_m": 700,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "正门至西南侧出入口"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立德门",
+      "b": "校医院",
+      "distance_m": 450,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "校医院位于校园东南生活区一带（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立德门",
+      "b": "聚翰斋",
+      "distance_m": 500,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "东南生活区宿舍群"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "时光广场",
+      "b": "汇元楼",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "正门广场至行政楼"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "时光广场",
+      "b": "档案馆",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微将档案馆列为校前区建筑"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "时光广场",
+      "b": "演会中心",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微将演会中心与立德门、汇元楼同列于深圳大学公交站附近"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇元楼",
+      "b": "汇文楼",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "行政楼与文科楼（H 座）相邻"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇元楼",
+      "b": "汇典楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "行政楼至图书馆北馆"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇元楼",
+      "b": "星空广场",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "校前区广场群"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "星空广场",
+      "b": "汇星楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "汇星楼为校园高地标志性建筑，位于广场北侧（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇文楼",
+      "b": "汇典楼",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "文科楼与图书馆北馆之间"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇文楼",
+      "b": "文山湖",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "文科楼西侧临文山湖"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇文楼",
+      "b": "石头坞",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "学生活动中心在文科楼以南生活区（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇文楼",
+      "b": "汇紫楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "文科楼（H 座）与教学楼（B/C 座）分列图书馆两侧"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇文楼",
+      "b": "演会中心",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微同列于深圳大学公交站附近"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇文楼",
+      "b": "汇德楼",
+      "distance_m": 500,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "师范学院楼位于文科楼一带（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇典楼",
+      "b": "天人广场",
+      "distance_m": 80,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "天人广场位于图书馆南北馆之间（本地宝）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "天人广场",
+      "b": "汇智楼",
+      "distance_m": 80,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "天人广场位于图书馆南北馆之间（本地宝）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇典楼",
+      "b": "汇紫楼",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "继续教育学院官网：汇紫楼位于图书馆东面"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇紫楼",
+      "b": "汇智楼",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "教学楼与图书馆南馆相邻"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇紫楼",
+      "b": "听山餐厅",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "听山餐厅位置待核，按生活区邻近估算"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇紫楼",
+      "b": "荔山餐厅",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "荔山餐厅为东区餐厅，位于校园东侧"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇智楼",
+      "b": "立言门",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "图书馆南馆至南门"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇智楼",
+      "b": "致艺楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "致艺楼（洞洞楼）位于图书馆东南侧（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇智楼",
+      "b": "致理楼",
+      "distance_m": 800,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "致理楼（理工楼）位于南区，需跨白石路（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇星楼",
+      "b": "汇典楼",
+      "distance_m": 450,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "科技楼（汇星楼）位于图书馆北侧高地"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇星楼",
+      "b": "立功门",
+      "distance_m": 500,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：立功门邻近深大地铁站，汇星楼位于校园北侧高地"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇星楼",
+      "b": "听荔餐厅",
+      "distance_m": 500,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "听荔餐厅为西北区餐厅（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇星楼",
+      "b": "汇德楼",
+      "distance_m": 600,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "汇德楼",
+      "b": "文山湖",
+      "distance_m": 450,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "文山湖",
+      "b": "杜鹃山",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "文山湖与杜鹃山为校园西侧相邻景观（图书馆官网文章提及）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "文山湖",
+      "b": "游泳馆",
+      "distance_m": 500,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "演会中心",
+      "b": "档案馆",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微同列于校前区"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "演会中心",
+      "b": "致艺楼",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "致艺楼",
+      "b": "荔山餐厅",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "致艺楼",
+      "b": "致理楼",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "致艺楼与理工楼同属“致”字序列南区建筑（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "致理楼",
+      "b": "南区宿舍",
+      "distance_m": 150,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "南区宿舍紧邻理工楼（百度百科）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "致理楼",
+      "b": "致远门",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：深大南站 B 出口至南区致远门步行约 5 分钟，致远门为南区出入口"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "南区宿舍",
+      "b": "立言门",
+      "distance_m": 600,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "南区至南门需跨白石路（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立言门",
+      "b": "致远门",
+      "distance_m": 500,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "校园东南与南侧出入口之间（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立功门",
+      "b": "高尔夫球场",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：深大北门公交站附近有立功门、高尔夫球场、小球馆、元平体育馆"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立功门",
+      "b": "元平体育馆",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：粤海校区从立功门进，停在元平体育场停车场"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "高尔夫球场",
+      "b": "小球馆",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微同列于校园北侧"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "元平体育馆",
+      "b": "元平体育场",
+      "distance_m": 150,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "体育馆与体育场相邻，体育场设停车场（官微）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "元平体育场",
+      "b": "小球馆",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微同列于校园北侧"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "元平体育场",
+      "b": "田径运动场",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "元平体育场即田径场看台所在（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "元平体育场",
+      "b": "听荔餐厅",
+      "distance_m": 450,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "听荔餐厅为西北区餐厅（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "田径运动场",
+      "b": "游泳馆",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "校医院",
+      "b": "听山餐厅",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "校医院",
+      "b": "凯风餐厅",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "凯风餐厅",
+      "b": "立业门",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：桂庙新村公交站附近有立业门、西苑宿舍区、凯风餐厅"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "立业门",
+      "b": "西苑宿舍区",
+      "distance_m": 150,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微同列于桂庙新村方向"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "西苑宿舍区",
+      "b": "聚翰斋",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "聚翰斋",
+      "b": "乔梧阁",
+      "distance_m": 150,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "学生宿舍群相邻（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "乔梧阁",
+      "b": "朝夕楼",
+      "distance_m": 150,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "学生宿舍群相邻（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "朝夕楼",
+      "b": "石头坞",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "听山餐厅",
+      "b": "凯风餐厅",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "两处餐厅分列校园中部与西南（待核）"
+    },
+    {
+      "campus": "粤海校区",
+      "a": "石头坞",
+      "b": "凯风餐厅",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟新门",
+      "b": "四方楼",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：深大丽湖校区东门公交站附近有惟新门、四方楼、图书馆；入校车辆从惟新门进、停四方楼停车场"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟新门",
+      "b": "启明楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "同上，启明楼即中央图书馆"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟新门",
+      "b": "惟文门",
+      "distance_m": 500,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "校门间沿校园边界（待核）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "四方楼",
+      "b": "启明楼",
+      "distance_m": 520,
+      "distance_verified": true,
+      "distance_basis": "地图路径规划",
+      "source_note": "腾讯地图路径规划：四方楼→启明楼步行 0.5 公里、约 8 分钟，分段里程合计约 520m（2026-11-28 查询）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "四方楼",
+      "b": "明德楼",
+      "distance_m": 150,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "读特：以七星线为界，北为经管法院楼（明德/明理/明律）、四方楼、启明楼，彼此相邻"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "明德楼",
+      "b": "明理楼",
+      "distance_m": 100,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "经管法院楼群相邻（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "明理楼",
+      "b": "明律楼",
+      "distance_m": 100,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "经管法院楼群相邻（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "四方楼",
+      "b": "明律楼",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "经管法院楼群与教学楼相邻（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "四方楼",
+      "b": "厚德广场",
+      "distance_m": 320,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "启明楼",
+      "b": "厚德广场",
+      "distance_m": 260,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "启明楼环绕四方楼教学区、行政楼、会议厅和礼堂（法学院《深大生活指南》）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "厚德广场",
+      "b": "进德广场",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "广场群相邻（待核）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "进德广场",
+      "b": "修业广场",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "广场群相邻（待核）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "修业广场",
+      "b": "文汇礼堂",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "会议中心位于广场群一侧（待核）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "文汇礼堂",
+      "b": "文韬楼",
+      "distance_m": 180,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "七星建筑群中会议中心与学术交流中心相邻（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "文韬楼",
+      "b": "守信楼",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "七星建筑群串联（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "守信楼",
+      "b": "守璞楼",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "七星建筑群串联（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "守璞楼",
+      "b": "至月岭",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "七星建筑群围绕至月岭（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "至月岭",
+      "b": "洗星湾",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "至月岭旁人工湖即洗星湾（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "洗星湾",
+      "b": "至畅体育馆",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "七星建筑群串联（读特）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "至畅体育馆",
+      "b": "至快体育场",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "体育馆与体育场相邻（读特、法学院）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "至快体育场",
+      "b": "风雨操场",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：至畅体育馆东边就是风雨操场"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "风雨操场",
+      "b": "游泳池",
+      "distance_m": 150,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：风雨操场北面即是丽湖的室外游泳池"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "至快体育场",
+      "b": "伐木餐厅",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：伐木餐厅位于至快体育场旁"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "伐木餐厅",
+      "b": "惟品门",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：深大总医院总站公交站附近有惟品门、伐木餐厅、体育场"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟品门",
+      "b": "风信子",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟品门",
+      "b": "下弦桥",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "下弦桥为跨大沙河车行桥，桥位待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "下弦桥",
+      "b": "启明楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "下弦桥北岸近二期教学区，桥位待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟理门",
+      "b": "守正楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟理门",
+      "b": "至快体育场",
+      "distance_m": 450,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟理门",
+      "b": "医务室",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "守正楼",
+      "b": "冬青树",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "二期宿舍与综合服务大厅相邻（待核）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "冬青树",
+      "b": "梧桐树",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "二期宿舍群相邻（待核）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "梧桐树",
+      "b": "伐檀餐厅",
+      "distance_m": 20,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：伐檀餐厅位于梧桐树宿舍楼一至三楼"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "伐檀餐厅",
+      "b": "三角梅",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "三角梅",
+      "b": "医务室",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟艺门",
+      "b": "至月岭",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "官微：南科大微电子公交站附近有惟艺门、至月岭"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟艺门",
+      "b": "守信楼",
+      "distance_m": 400,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "惟文门",
+      "b": "文韬楼",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "上弦桥",
+      "b": "四方楼",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "上弦桥为跨大沙河车行桥，桥位待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "上弦桥",
+      "b": "至快体育场",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "桥南岸接近二期运动区，桥位待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "和弦桥",
+      "b": "洗星湾",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "和弦桥为景观桥，邻近人工湖，桥位待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "和弦桥",
+      "b": "一期图书馆",
+      "distance_m": 350,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：一期图书馆靠近一期宿舍，景观桥连接两岸，桥位待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "一期图书馆",
+      "b": "风信子",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：一期图书馆靠近一期宿舍"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "风信子",
+      "b": "山楂树",
+      "distance_m": 120,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "一期三栋宿舍相邻（法学院）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "山楂树",
+      "b": "胡杨林",
+      "distance_m": 120,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "一期三栋宿舍相邻（法学院）"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "山楂树",
+      "b": "采葛餐厅",
+      "distance_m": 30,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：采葛餐厅位于山楂树宿舍楼下"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "胡杨林",
+      "b": "采薇餐厅",
+      "distance_m": 200,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "采薇餐厅",
+      "b": "至畅体育馆",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "法学院：一期篮球场在至畅体育馆对面，采薇餐厅位于篮球场对面"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "一期图书馆",
+      "b": "采薇餐厅",
+      "distance_m": 250,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    },
+    {
+      "campus": "丽湖校区",
+      "a": "采葛餐厅",
+      "b": "惟品门",
+      "distance_m": 300,
+      "distance_verified": false,
+      "distance_basis": "估算：按公开资料记载的相对方位与校园平面尺度推算，误差约 ±40%，非实测",
+      "source_note": "待核"
+    }
+  ]
+}

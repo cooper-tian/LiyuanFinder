@@ -1,0 +1,129 @@
+# 真实环境变量和密钥（严禁提交）
+.env
+.env.*
+!.env.example
+!.env.nas.example
+keys.txt
+nas-backups/
+
+# Python 虚拟环境和缓存
+.venv/
+.venv*/
+venv/
+venv*/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.pytype/
+.pyre/
+.ipynb_checkpoints/
+
+# Streamlit 私密配置
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# 常见私钥与证书容器
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+
+# 模型与程序缓存
+.cache/
+*.log
+logs/
+reports/.embedding_cache.json
+reports/tmp*.png
+reports/daily_auto_match_*.md
+reports/item_analysis_formal*
+reports/web_analysis*
+
+# 上传文件与备份（可能包含敏感图片/数据）
+uploads/
+backups/
+restricted/
+*.bak
+/test.jpg
+
+# 本地智能体的记忆、备份和个人配置
+.workbuddy/
+.codex/
+.agents/
+
+# 生产数据库（SQLite 为唯一生产业务数据源）
+# 含真实数据，严禁提交
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# 旧版 JSON 业务数据与私密核验信息（同样可能含真实数据）
+/data/*.json
+/data/private/
+
+# JSON 并发写入产生的临时锁文件
+*.json.lock
+
+# 部署压缩包
+*.zip
+*.tar.gz
+*.tgz
+
+# Python 打包文件
+build/
+dist/
+*.egg-info/
+
+# 前端依赖与构建产物
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# 测试覆盖率文件
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+
+# 操作系统和编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# GitHub 上传前审查补充
+*.key
+*.jks
+*.keystore
+.envrc
+.envrc.*
+/images/*
+!/images/.gitkeep
+/tests/data/*
+!/tests/data/campus_graph_mock.json
+/baseline/
+/reports/*
+!/reports/experiment_results.json
+!/reports/experiment_report.md
+!/reports/experiments/
+/reports/experiments/*
+!/reports/experiments/report.md
+!/reports/experiments/figures/
+*.tmp
+~$*

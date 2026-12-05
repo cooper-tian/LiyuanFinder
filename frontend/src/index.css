@@ -1,0 +1,364 @@
+@import "tailwindcss";
+
+@theme {
+  /* 清亮通透的瓷白中性灰阶（去黄提白，保留四层空间层次） */
+  --color-canvas: #F9F9F8;
+  --color-linen: #F2F2F1;
+  --color-surface: #FFFFFF;
+  --color-obsidian: #18181B;
+  --color-border: #E6E6E4;
+  --color-border-strong: #D1D1CE;
+  --color-ink: #18181B;
+  --color-ink-secondary: #52525B;
+  --color-ink-muted: #71717A;
+  /* 深大勃艮第酒红（庄重克制不艳） */
+  --color-primary: #7A1B33;
+  --color-primary-hover: #611327;
+  --color-primary-soft: #F9F0F2;
+  --color-primary-border: #E6C7CF;
+  /* 语义绿（仅用于已归还 / 成功态） */
+  --color-success: #266A4A;
+  --color-success-soft: #EDF5F0;
+  --color-danger: #B42318;
+  --color-danger-soft: #FEF3F2;
+  /* 大厂字体栈：Inter Variable 负责西文/编号/等宽数字，中文字体优先 PingFang / HarmonyOS / MiSans */
+  --font-sans: "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --font-mono: "Inter Variable", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02" 1, "cv03" 1, "cv04" 1, "cv11" 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  /* 清晰的键盘焦点指示圈（不破坏鼠标点击观感） */
+  :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* 移动端底部安全区留白 */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* ============================================================
+   LiyuanFinder Design System · lf-*
+   克制的酒红 + 瓷白；层级靠字重/留白/细线，不靠装饰
+   ============================================================ */
+
+/* 卡片：一层细边 + 极浅投影，圆角 16 */
+.lf-card {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03);
+}
+
+/* 小型大写眉题：用于页面身份与区块标注 */
+.lf-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-muted);
+}
+
+/* 区块序号：等宽数字 */
+.lf-index {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+/* 表单字段：40px 高，聚焦时酒红细环 */
+.lf-field {
+  min-height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background: #fff;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-ink);
+  transition: border-color 150ms ease, box-shadow 180ms ease;
+}
+.lf-field::placeholder { color: #A1A1AA; }
+.lf-field:hover:not(:disabled) { border-color: var(--color-border-strong); }
+.lf-field:focus,
+.lf-field:focus-visible {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(122, 27, 51, 0.10);
+}
+
+.lf-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-ink-secondary);
+}
+
+/* 胶囊状态标签 */
+.lf-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* 状态圆点 */
+.lf-dot { width: 6px; height: 6px; border-radius: 999px; flex-shrink: 0; }
+
+/* 无滚动条横向滚动 */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* 录音电平条 */
+@keyframes lf-eq {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+.lf-eq > span {
+  display: block;
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: currentColor;
+  transform-origin: center;
+  animation: lf-eq 900ms ease-in-out infinite;
+}
+.lf-eq > span:nth-child(2) { animation-delay: 150ms; }
+.lf-eq > span:nth-child(3) { animation-delay: 300ms; }
+.lf-eq > span:nth-child(4) { animation-delay: 450ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lf-eq > span { animation: none; transform: scaleY(0.7); }
+}
+
+/* 极浅中性建筑点阵微纹理（清透无黄调） */
+.bg-architectural-grid {
+  background-color: #F9F9F8;
+  background-image: radial-gradient(rgba(24, 24, 27, 0.055) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* 克制的物理微阴影 */
+.surface-elevated {
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.04),
+    0 4px 14px rgba(24, 24, 27, 0.03);
+}
+
+.surface-card-hover {
+  transition:
+    border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.surface-card-hover:hover {
+  border-color: #D1D1CE;
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.05),
+    0 10px 26px rgba(24, 24, 27, 0.06);
+}
+
+/* 酒红主按钮：1px 顶部微高光边 + 极浅底影 + 按下阻尼 */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 1px 2px rgba(24, 24, 27, 0.14);
+  transition:
+    background-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 120ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 3px 10px rgba(122, 27, 51, 0.24);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.982);
+  box-shadow:
+    inset 0 1px 2px rgba(24, 24, 27, 0.24),
+    0 1px 1px rgba(24, 24, 27, 0.08);
+}
+
+/* 曜石黑压重按钮 */
+.btn-obsidian {
+  background-color: #18181B;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 1px 2px rgba(24, 24, 27, 0.18);
+  transition:
+    background-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 120ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-obsidian:hover:not(:disabled) {
+  background-color: #27272A;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.20),
+    0 3px 10px rgba(24, 24, 27, 0.18);
+}
+
+.btn-obsidian:active:not(:disabled) {
+  transform: scale(0.982);
+}
+
+.btn-secondary {
+  border: 1px solid var(--color-border);
+  background-color: #ffffff;
+  color: var(--color-ink-secondary);
+  box-shadow: 0 1px 1px rgba(24, 24, 27, 0.02);
+  transition:
+    border-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 120ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  border-color: var(--color-border-strong);
+  background-color: #fafafa;
+  color: var(--color-ink);
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* 聚焦复合搜索槽光环（Focus Halo） */
+.search-halo {
+  transition:
+    border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.search-halo:focus-within {
+  border-color: #7A1B33;
+  box-shadow:
+    0 0 0 3px rgba(122, 27, 51, 0.10),
+    0 8px 24px rgba(24, 24, 27, 0.06);
+}
+
+/* 鼠标跟随微光层（通过 --mx / --my CSS 变量驱动，零 React 重渲染） */
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    background-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 120ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.spotlight-card:active {
+  transform: scale(0.992);
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 240ms ease;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    var(--sheen-color, rgba(255, 255, 255, 0.12)),
+    transparent 70%
+  );
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+.spotlight-primary {
+  --sheen-color: rgba(255, 255, 255, 0.13);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.20),
+    0 2px 6px rgba(122, 27, 51, 0.18),
+    0 10px 26px rgba(122, 27, 51, 0.12);
+}
+
+.spotlight-primary:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 4px 12px rgba(122, 27, 51, 0.24),
+    0 14px 32px rgba(122, 27, 51, 0.14);
+}
+
+.spotlight-light {
+  --sheen-color: rgba(122, 27, 51, 0.045);
+}
+
+.spotlight-light:hover {
+  border-color: #DFC0C8;
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.05),
+    0 10px 26px rgba(122, 27, 51, 0.06);
+}
+
+/* 柔和中性灰扫光骨架屏（Shimmer） */
+@keyframes shimmer-slide {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    105deg,
+    #ffffff 25%,
+    #f3f3f2 45%,
+    #ffffff 65%
+  );
+  background-size: 220% 100%;
+  animation: shimmer-slide 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer {
+    animation: none;
+    background: #ffffff;
+  }
+  .btn-primary,
+  .btn-obsidian,
+  .btn-secondary,
+  .spotlight-card,
+  .surface-card-hover,
+  .search-halo {
+    transition: none !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,3069 @@
+{
+  "meta": {
+    "seed": 20261127,
+    "n_lost": 50,
+    "n_found": 50,
+    "n_matched": 30,
+    "n_unmatched": 20,
+    "repeats": 5,
+    "generated_at": "2026-11-27T11:04:34.249325"
+  },
+  "algorithms": {
+    "A": {
+      "label": "传统关键词匹配",
+      "top1_accuracy": 0.8,
+      "top3_accuracy": 0.9667,
+      "false_positive_rate": 0.6,
+      "avg_response_time_ms": 0.068,
+      "top1_hits": 24,
+      "top3_hits": 29,
+      "matched_queries": 30,
+      "unmatched_queries": 20,
+      "false_positive_count": 12,
+      "detail": [
+        {
+          "lost_id": "L000001",
+          "true_found_id": "F000001",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 57.14,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000013"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000002",
+          "true_found_id": "F000002",
+          "has_true_match": true,
+          "top1": "F000002",
+          "top1_score": 83.33,
+          "top3": [
+            "F000002",
+            "F000021",
+            "F000003"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000003",
+          "true_found_id": "F000003",
+          "has_true_match": true,
+          "top1": "F000003",
+          "top1_score": 81.25,
+          "top3": [
+            "F000003",
+            "F000033",
+            "F000023"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000004",
+          "true_found_id": "F000004",
+          "has_true_match": true,
+          "top1": "F000004",
+          "top1_score": 73.33,
+          "top3": [
+            "F000004",
+            "F000036",
+            "F000028"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000005",
+          "true_found_id": "F000005",
+          "has_true_match": true,
+          "top1": "F000005",
+          "top1_score": 62.5,
+          "top3": [
+            "F000005",
+            "F000001",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000006",
+          "true_found_id": "F000006",
+          "has_true_match": true,
+          "top1": "F000006",
+          "top1_score": 86.67,
+          "top3": [
+            "F000006",
+            "F000035",
+            "F000038"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000007",
+          "true_found_id": "F000007",
+          "has_true_match": true,
+          "top1": "F000007",
+          "top1_score": 42.86,
+          "top3": [
+            "F000007",
+            "F000012",
+            "F000030"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000008",
+          "true_found_id": "F000008",
+          "has_true_match": true,
+          "top1": "F000031",
+          "top1_score": 84.62,
+          "top3": [
+            "F000031",
+            "F000044",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000009",
+          "true_found_id": "F000009",
+          "has_true_match": true,
+          "top1": "F000009",
+          "top1_score": 62.5,
+          "top3": [
+            "F000009",
+            "F000005",
+            "F000026"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000010",
+          "true_found_id": "F000010",
+          "has_true_match": true,
+          "top1": "F000010",
+          "top1_score": 81.82,
+          "top3": [
+            "F000010",
+            "F000040",
+            "F000027"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000011",
+          "true_found_id": "F000011",
+          "has_true_match": true,
+          "top1": "F000011",
+          "top1_score": 75.0,
+          "top3": [
+            "F000011",
+            "F000018",
+            "F000029"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000012",
+          "true_found_id": "F000012",
+          "has_true_match": true,
+          "top1": "F000012",
+          "top1_score": 46.67,
+          "top3": [
+            "F000012",
+            "F000007",
+            "F000030"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000013",
+          "true_found_id": "F000013",
+          "has_true_match": true,
+          "top1": "F000013",
+          "top1_score": 60.0,
+          "top3": [
+            "F000013",
+            "F000001",
+            "F000005"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000014",
+          "true_found_id": "F000014",
+          "has_true_match": true,
+          "top1": "F000014",
+          "top1_score": 82.35,
+          "top3": [
+            "F000014",
+            "F000050",
+            "F000031"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000015",
+          "true_found_id": "F000015",
+          "has_true_match": true,
+          "top1": "F000015",
+          "top1_score": 73.33,
+          "top3": [
+            "F000015",
+            "F000009",
+            "F000037"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000016",
+          "true_found_id": "F000016",
+          "has_true_match": true,
+          "top1": "F000016",
+          "top1_score": 86.67,
+          "top3": [
+            "F000016",
+            "F000038",
+            "F000035"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000017",
+          "true_found_id": "F000017",
+          "has_true_match": true,
+          "top1": "F000017",
+          "top1_score": 73.33,
+          "top3": [
+            "F000017",
+            "F000024",
+            "F000002"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000018",
+          "true_found_id": "F000018",
+          "has_true_match": true,
+          "top1": "F000018",
+          "top1_score": 75.0,
+          "top3": [
+            "F000018",
+            "F000011",
+            "F000024"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000019",
+          "true_found_id": "F000019",
+          "has_true_match": true,
+          "top1": "F000044",
+          "top1_score": 84.62,
+          "top3": [
+            "F000044",
+            "F000031",
+            "F000019"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000020",
+          "true_found_id": "F000020",
+          "has_true_match": true,
+          "top1": "F000043",
+          "top1_score": 73.33,
+          "top3": [
+            "F000043",
+            "F000046",
+            "F000049"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000021",
+          "true_found_id": "F000021",
+          "has_true_match": true,
+          "top1": "F000021",
+          "top1_score": 83.33,
+          "top3": [
+            "F000021",
+            "F000002",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000022",
+          "true_found_id": "F000022",
+          "has_true_match": true,
+          "top1": "F000039",
+          "top1_score": 91.67,
+          "top3": [
+            "F000039",
+            "F000022",
+            "F000025"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000023",
+          "true_found_id": "F000023",
+          "has_true_match": true,
+          "top1": "F000023",
+          "top1_score": 81.25,
+          "top3": [
+            "F000023",
+            "F000033",
+            "F000003"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000024",
+          "true_found_id": "F000024",
+          "has_true_match": true,
+          "top1": "F000024",
+          "top1_score": 75.0,
+          "top3": [
+            "F000024",
+            "F000017",
+            "F000018"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000025",
+          "true_found_id": "F000025",
+          "has_true_match": true,
+          "top1": "F000039",
+          "top1_score": 83.33,
+          "top3": [
+            "F000039",
+            "F000025",
+            "F000022"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000026",
+          "true_found_id": "F000026",
+          "has_true_match": true,
+          "top1": "F000026",
+          "top1_score": 57.14,
+          "top3": [
+            "F000026",
+            "F000005",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000027",
+          "true_found_id": "F000027",
+          "has_true_match": true,
+          "top1": "F000027",
+          "top1_score": 81.82,
+          "top3": [
+            "F000027",
+            "F000040",
+            "F000010"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000028",
+          "true_found_id": "F000028",
+          "has_true_match": true,
+          "top1": "F000036",
+          "top1_score": 71.43,
+          "top3": [
+            "F000036",
+            "F000028",
+            "F000004"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000029",
+          "true_found_id": "F000029",
+          "has_true_match": true,
+          "top1": "F000029",
+          "top1_score": 60.0,
+          "top3": [
+            "F000029",
+            "F000011",
+            "F000018"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000030",
+          "true_found_id": "F000030",
+          "has_true_match": true,
+          "top1": "F000030",
+          "top1_score": 80.0,
+          "top3": [
+            "F000030",
+            "F000032",
+            "F000047"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000031",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 35.71,
+          "top3": [
+            "F000007",
+            "F000032",
+            "F000047"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000032",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000024",
+          "top1_score": 54.55,
+          "top3": [
+            "F000024",
+            "F000018",
+            "F000003"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000033",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 81.25,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000045"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000034",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000036",
+          "top1_score": 85.71,
+          "top3": [
+            "F000036",
+            "F000004",
+            "F000028"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000035",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000041",
+          "top1_score": 82.35,
+          "top3": [
+            "F000041",
+            "F000037",
+            "F000020"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000036",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000002",
+          "top1_score": 45.45,
+          "top3": [
+            "F000002",
+            "F000021",
+            "F000006"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000037",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 35.71,
+          "top3": [
+            "F000007",
+            "F000030",
+            "F000012"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000038",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000045",
+          "top1_score": 86.67,
+          "top3": [
+            "F000045",
+            "F000048",
+            "F000003"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000039",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 81.25,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000038"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000040",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 75.0,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000048"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000041",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 71.43,
+          "top3": [
+            "F000034",
+            "F000008",
+            "F000042"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000042",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 71.43,
+          "top3": [
+            "F000034",
+            "F000042",
+            "F000013"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000043",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000037",
+          "top1_score": 93.33,
+          "top3": [
+            "F000037",
+            "F000041",
+            "F000020"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000044",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 71.43,
+          "top3": [
+            "F000034",
+            "F000008",
+            "F000023"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000045",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000032",
+          "top1_score": 78.57,
+          "top3": [
+            "F000032",
+            "F000047",
+            "F000030"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000046",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 33.33,
+          "top3": [
+            "F000007",
+            "F000012",
+            "F000030"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000047",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000031",
+          "top1_score": 84.62,
+          "top3": [
+            "F000031",
+            "F000044",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000048",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000015",
+          "top1_score": 50.0,
+          "top3": [
+            "F000015",
+            "F000025",
+            "F000007"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000049",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 35.71,
+          "top3": [
+            "F000007",
+            "F000030",
+            "F000012"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000050",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000017",
+          "top1_score": 42.86,
+          "top3": [
+            "F000017",
+            "F000022",
+            "F000025"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        }
+      ]
+    },
+    "B": {
+      "label": "类别+颜色匹配",
+      "top1_accuracy": 0.7333,
+      "top3_accuracy": 0.9667,
+      "false_positive_rate": 1.0,
+      "avg_response_time_ms": 0.01,
+      "top1_hits": 22,
+      "top3_hits": 29,
+      "matched_queries": 30,
+      "unmatched_queries": 20,
+      "false_positive_count": 20,
+      "detail": [
+        {
+          "lost_id": "L000001",
+          "true_found_id": "F000001",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 100.0,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000002",
+          "true_found_id": "F000002",
+          "has_true_match": true,
+          "top1": "F000002",
+          "top1_score": 100.0,
+          "top3": [
+            "F000002",
+            "F000021",
+            "F000027"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000003",
+          "true_found_id": "F000003",
+          "has_true_match": true,
+          "top1": "F000003",
+          "top1_score": 100.0,
+          "top3": [
+            "F000003",
+            "F000010",
+            "F000023"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000004",
+          "true_found_id": "F000004",
+          "has_true_match": true,
+          "top1": "F000004",
+          "top1_score": 100.0,
+          "top3": [
+            "F000004",
+            "F000036",
+            "F000028"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000005",
+          "true_found_id": "F000005",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 100.0,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000026"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000006",
+          "true_found_id": "F000006",
+          "has_true_match": true,
+          "top1": "F000006",
+          "top1_score": 100.0,
+          "top3": [
+            "F000006",
+            "F000035",
+            "F000016"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000007",
+          "true_found_id": "F000007",
+          "has_true_match": true,
+          "top1": "F000007",
+          "top1_score": 100.0,
+          "top3": [
+            "F000007",
+            "F000012",
+            "F000008"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000008",
+          "true_found_id": "F000008",
+          "has_true_match": true,
+          "top1": "F000008",
+          "top1_score": 100.0,
+          "top3": [
+            "F000008",
+            "F000031",
+            "F000019"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000009",
+          "true_found_id": "F000009",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 100.0,
+          "top3": [
+            "F000001",
+            "F000009",
+            "F000005"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000010",
+          "true_found_id": "F000010",
+          "has_true_match": true,
+          "top1": "F000010",
+          "top1_score": 100.0,
+          "top3": [
+            "F000010",
+            "F000040",
+            "F000003"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000011",
+          "true_found_id": "F000011",
+          "has_true_match": true,
+          "top1": "F000011",
+          "top1_score": 100.0,
+          "top3": [
+            "F000011",
+            "F000018",
+            "F000029"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000012",
+          "true_found_id": "F000012",
+          "has_true_match": true,
+          "top1": "F000012",
+          "top1_score": 100.0,
+          "top3": [
+            "F000012",
+            "F000007",
+            "F000008"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000013",
+          "true_found_id": "F000013",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 100.0,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000009"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000014",
+          "true_found_id": "F000014",
+          "has_true_match": true,
+          "top1": "F000014",
+          "top1_score": 100.0,
+          "top3": [
+            "F000014",
+            "F000050",
+            "F000003"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000015",
+          "true_found_id": "F000015",
+          "has_true_match": true,
+          "top1": "F000015",
+          "top1_score": 100.0,
+          "top3": [
+            "F000015",
+            "F000039",
+            "F000022"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000016",
+          "true_found_id": "F000016",
+          "has_true_match": true,
+          "top1": "F000016",
+          "top1_score": 100.0,
+          "top3": [
+            "F000016",
+            "F000006",
+            "F000035"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000017",
+          "true_found_id": "F000017",
+          "has_true_match": true,
+          "top1": "F000017",
+          "top1_score": 100.0,
+          "top3": [
+            "F000017",
+            "F000015",
+            "F000022"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000018",
+          "true_found_id": "F000018",
+          "has_true_match": true,
+          "top1": "F000011",
+          "top1_score": 100.0,
+          "top3": [
+            "F000011",
+            "F000018",
+            "F000029"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000019",
+          "true_found_id": "F000019",
+          "has_true_match": true,
+          "top1": "F000008",
+          "top1_score": 100.0,
+          "top3": [
+            "F000008",
+            "F000019",
+            "F000031"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000020",
+          "true_found_id": "F000020",
+          "has_true_match": true,
+          "top1": "F000020",
+          "top1_score": 100.0,
+          "top3": [
+            "F000020",
+            "F000043",
+            "F000031"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000021",
+          "true_found_id": "F000021",
+          "has_true_match": true,
+          "top1": "F000002",
+          "top1_score": 100.0,
+          "top3": [
+            "F000002",
+            "F000021",
+            "F000027"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000022",
+          "true_found_id": "F000022",
+          "has_true_match": true,
+          "top1": "F000022",
+          "top1_score": 100.0,
+          "top3": [
+            "F000022",
+            "F000025",
+            "F000039"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000023",
+          "true_found_id": "F000023",
+          "has_true_match": true,
+          "top1": "F000023",
+          "top1_score": 100.0,
+          "top3": [
+            "F000023",
+            "F000033",
+            "F000003"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000024",
+          "true_found_id": "F000024",
+          "has_true_match": true,
+          "top1": "F000024",
+          "top1_score": 100.0,
+          "top3": [
+            "F000024",
+            "F000029",
+            "F000011"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000025",
+          "true_found_id": "F000025",
+          "has_true_match": true,
+          "top1": "F000022",
+          "top1_score": 100.0,
+          "top3": [
+            "F000022",
+            "F000025",
+            "F000039"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000026",
+          "true_found_id": "F000026",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 100.0,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000026"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000027",
+          "true_found_id": "F000027",
+          "has_true_match": true,
+          "top1": "F000027",
+          "top1_score": 100.0,
+          "top3": [
+            "F000027",
+            "F000010",
+            "F000040"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000028",
+          "true_found_id": "F000028",
+          "has_true_match": true,
+          "top1": "F000028",
+          "top1_score": 100.0,
+          "top3": [
+            "F000028",
+            "F000036",
+            "F000004"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000029",
+          "true_found_id": "F000029",
+          "has_true_match": true,
+          "top1": "F000029",
+          "top1_score": 100.0,
+          "top3": [
+            "F000029",
+            "F000024",
+            "F000011"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000030",
+          "true_found_id": "F000030",
+          "has_true_match": true,
+          "top1": "F000030",
+          "top1_score": 100.0,
+          "top3": [
+            "F000030",
+            "F000032",
+            "F000047"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000031",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 100.0,
+          "top3": [
+            "F000007",
+            "F000012",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000032",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000029",
+          "top1_score": 100.0,
+          "top3": [
+            "F000029",
+            "F000011",
+            "F000018"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000033",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 100.0,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000032"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000034",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000036",
+          "top1_score": 100.0,
+          "top3": [
+            "F000036",
+            "F000004",
+            "F000028"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000035",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000041",
+          "top1_score": 100.0,
+          "top3": [
+            "F000041",
+            "F000037",
+            "F000001"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000036",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000002",
+          "top1_score": 66.67,
+          "top3": [
+            "F000002",
+            "F000021",
+            "F000023"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000037",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 100.0,
+          "top3": [
+            "F000007",
+            "F000012",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000038",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000006",
+          "top1_score": 66.67,
+          "top3": [
+            "F000006",
+            "F000045",
+            "F000048"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000039",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 100.0,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000013"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000040",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 100.0,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000032"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000041",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 66.67,
+          "top3": [
+            "F000034",
+            "F000029",
+            "F000011"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000042",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 86.67,
+          "top3": [
+            "F000034",
+            "F000029",
+            "F000011"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000043",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000037",
+          "top1_score": 100.0,
+          "top3": [
+            "F000037",
+            "F000041",
+            "F000001"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000044",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 86.67,
+          "top3": [
+            "F000034",
+            "F000029",
+            "F000011"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000045",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000030",
+          "top1_score": 100.0,
+          "top3": [
+            "F000030",
+            "F000032",
+            "F000047"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000046",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000012",
+          "top1_score": 100.0,
+          "top3": [
+            "F000012",
+            "F000007",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000047",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000008",
+          "top1_score": 100.0,
+          "top3": [
+            "F000008",
+            "F000044",
+            "F000019"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000048",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000015",
+          "top1_score": 100.0,
+          "top3": [
+            "F000015",
+            "F000022",
+            "F000013"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000049",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 100.0,
+          "top3": [
+            "F000007",
+            "F000012",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000050",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000017",
+          "top1_score": 66.67,
+          "top3": [
+            "F000017",
+            "F000015",
+            "F000022"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        }
+      ]
+    },
+    "C": {
+      "label": "类别+颜色+时间+地点匹配",
+      "top1_accuracy": 0.9667,
+      "top3_accuracy": 1.0,
+      "false_positive_rate": 0.6,
+      "avg_response_time_ms": 0.044,
+      "top1_hits": 29,
+      "top3_hits": 30,
+      "matched_queries": 30,
+      "unmatched_queries": 20,
+      "false_positive_count": 12,
+      "detail": [
+        {
+          "lost_id": "L000001",
+          "true_found_id": "F000001",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 100.0,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000013"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000002",
+          "true_found_id": "F000002",
+          "has_true_match": true,
+          "top1": "F000002",
+          "top1_score": 98.55,
+          "top3": [
+            "F000002",
+            "F000021",
+            "F000003"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000003",
+          "true_found_id": "F000003",
+          "has_true_match": true,
+          "top1": "F000003",
+          "top1_score": 94.9,
+          "top3": [
+            "F000003",
+            "F000002",
+            "F000010"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000004",
+          "true_found_id": "F000004",
+          "has_true_match": true,
+          "top1": "F000004",
+          "top1_score": 99.6,
+          "top3": [
+            "F000004",
+            "F000028",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000005",
+          "true_found_id": "F000005",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 100.0,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000026"
+          ],
+          "top1_correct": false,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000006",
+          "true_found_id": "F000006",
+          "has_true_match": true,
+          "top1": "F000006",
+          "top1_score": 96.15,
+          "top3": [
+            "F000006",
+            "F000035",
+            "F000038"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000007",
+          "true_found_id": "F000007",
+          "has_true_match": true,
+          "top1": "F000007",
+          "top1_score": 99.21,
+          "top3": [
+            "F000007",
+            "F000020",
+            "F000044"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000008",
+          "true_found_id": "F000008",
+          "has_true_match": true,
+          "top1": "F000008",
+          "top1_score": 94.47,
+          "top3": [
+            "F000008",
+            "F000020",
+            "F000031"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000009",
+          "true_found_id": "F000009",
+          "has_true_match": true,
+          "top1": "F000009",
+          "top1_score": 95.6,
+          "top3": [
+            "F000009",
+            "F000026",
+            "F000037"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000010",
+          "true_found_id": "F000010",
+          "has_true_match": true,
+          "top1": "F000010",
+          "top1_score": 94.59,
+          "top3": [
+            "F000010",
+            "F000040",
+            "F000027"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000011",
+          "true_found_id": "F000011",
+          "has_true_match": true,
+          "top1": "F000011",
+          "top1_score": 98.0,
+          "top3": [
+            "F000011",
+            "F000018",
+            "F000005"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000012",
+          "true_found_id": "F000012",
+          "has_true_match": true,
+          "top1": "F000012",
+          "top1_score": 99.44,
+          "top3": [
+            "F000012",
+            "F000007",
+            "F000037"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000013",
+          "true_found_id": "F000013",
+          "has_true_match": true,
+          "top1": "F000013",
+          "top1_score": 97.27,
+          "top3": [
+            "F000013",
+            "F000005",
+            "F000001"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000014",
+          "true_found_id": "F000014",
+          "has_true_match": true,
+          "top1": "F000014",
+          "top1_score": 100.0,
+          "top3": [
+            "F000014",
+            "F000050",
+            "F000015"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000015",
+          "true_found_id": "F000015",
+          "has_true_match": true,
+          "top1": "F000015",
+          "top1_score": 94.39,
+          "top3": [
+            "F000015",
+            "F000009",
+            "F000016"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000016",
+          "true_found_id": "F000016",
+          "has_true_match": true,
+          "top1": "F000016",
+          "top1_score": 94.76,
+          "top3": [
+            "F000016",
+            "F000038",
+            "F000021"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000017",
+          "true_found_id": "F000017",
+          "has_true_match": true,
+          "top1": "F000017",
+          "top1_score": 95.89,
+          "top3": [
+            "F000017",
+            "F000015",
+            "F000041"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000018",
+          "true_found_id": "F000018",
+          "has_true_match": true,
+          "top1": "F000018",
+          "top1_score": 94.59,
+          "top3": [
+            "F000018",
+            "F000011",
+            "F000029"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000019",
+          "true_found_id": "F000019",
+          "has_true_match": true,
+          "top1": "F000019",
+          "top1_score": 99.34,
+          "top3": [
+            "F000019",
+            "F000008",
+            "F000044"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000020",
+          "true_found_id": "F000020",
+          "has_true_match": true,
+          "top1": "F000020",
+          "top1_score": 95.01,
+          "top3": [
+            "F000020",
+            "F000043",
+            "F000008"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000021",
+          "true_found_id": "F000021",
+          "has_true_match": true,
+          "top1": "F000021",
+          "top1_score": 95.99,
+          "top3": [
+            "F000021",
+            "F000002",
+            "F000010"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000022",
+          "true_found_id": "F000022",
+          "has_true_match": true,
+          "top1": "F000022",
+          "top1_score": 95.38,
+          "top3": [
+            "F000022",
+            "F000025",
+            "F000039"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000023",
+          "true_found_id": "F000023",
+          "has_true_match": true,
+          "top1": "F000023",
+          "top1_score": 98.97,
+          "top3": [
+            "F000023",
+            "F000033",
+            "F000043"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000024",
+          "true_found_id": "F000024",
+          "has_true_match": true,
+          "top1": "F000024",
+          "top1_score": 98.51,
+          "top3": [
+            "F000024",
+            "F000018",
+            "F000021"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000025",
+          "true_found_id": "F000025",
+          "has_true_match": true,
+          "top1": "F000025",
+          "top1_score": 98.74,
+          "top3": [
+            "F000025",
+            "F000039",
+            "F000022"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000026",
+          "true_found_id": "F000026",
+          "has_true_match": true,
+          "top1": "F000026",
+          "top1_score": 96.79,
+          "top3": [
+            "F000026",
+            "F000005",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000027",
+          "true_found_id": "F000027",
+          "has_true_match": true,
+          "top1": "F000027",
+          "top1_score": 100.0,
+          "top3": [
+            "F000027",
+            "F000010",
+            "F000021"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000028",
+          "true_found_id": "F000028",
+          "has_true_match": true,
+          "top1": "F000028",
+          "top1_score": 94.89,
+          "top3": [
+            "F000028",
+            "F000004",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000029",
+          "true_found_id": "F000029",
+          "has_true_match": true,
+          "top1": "F000029",
+          "top1_score": 95.44,
+          "top3": [
+            "F000029",
+            "F000042",
+            "F000011"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000030",
+          "true_found_id": "F000030",
+          "has_true_match": true,
+          "top1": "F000030",
+          "top1_score": 98.97,
+          "top3": [
+            "F000030",
+            "F000032",
+            "F000047"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000031",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 79.14,
+          "top3": [
+            "F000007",
+            "F000044",
+            "F000043"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000032",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000024",
+          "top1_score": 75.55,
+          "top3": [
+            "F000024",
+            "F000018",
+            "F000003"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000033",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 80.05,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000032"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000034",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000036",
+          "top1_score": 76.92,
+          "top3": [
+            "F000036",
+            "F000019",
+            "F000028"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000035",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000041",
+          "top1_score": 74.8,
+          "top3": [
+            "F000041",
+            "F000001",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000036",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000021",
+          "top1_score": 55.89,
+          "top3": [
+            "F000021",
+            "F000033",
+            "F000023"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000037",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 59.83,
+          "top3": [
+            "F000007",
+            "F000020",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000038",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000045",
+          "top1_score": 63.59,
+          "top3": [
+            "F000045",
+            "F000006",
+            "F000048"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000039",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 83.13,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000028"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000040",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 61.63,
+          "top3": [
+            "F000050",
+            "F000032",
+            "F000043"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000041",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000008",
+          "top1_score": 49.36,
+          "top3": [
+            "F000008",
+            "F000034",
+            "F000029"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000042",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000029",
+          "top1_score": 53.85,
+          "top3": [
+            "F000029",
+            "F000034",
+            "F000013"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000043",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000041",
+          "top1_score": 78.35,
+          "top3": [
+            "F000041",
+            "F000037",
+            "F000026"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000044",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 66.99,
+          "top3": [
+            "F000034",
+            "F000023",
+            "F000029"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000045",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000030",
+          "top1_score": 82.61,
+          "top3": [
+            "F000030",
+            "F000032",
+            "F000047"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000046",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 66.86,
+          "top3": [
+            "F000007",
+            "F000033",
+            "F000019"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000047",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000049",
+          "top1_score": 62.5,
+          "top3": [
+            "F000049",
+            "F000046",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000048",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000022",
+          "top1_score": 66.06,
+          "top3": [
+            "F000022",
+            "F000015",
+            "F000013"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000049",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 81.61,
+          "top3": [
+            "F000007",
+            "F000019",
+            "F000044"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000050",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000022",
+          "top1_score": 64.43,
+          "top3": [
+            "F000022",
+            "F000039",
+            "F000040"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        }
+      ]
+    },
+    "D": {
+      "label": "完整多维度加权匹配",
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "false_positive_rate": 0.45,
+      "avg_response_time_ms": 0.156,
+      "top1_hits": 30,
+      "top3_hits": 30,
+      "matched_queries": 30,
+      "unmatched_queries": 20,
+      "false_positive_count": 9,
+      "detail": [
+        {
+          "lost_id": "L000001",
+          "true_found_id": "F000001",
+          "has_true_match": true,
+          "top1": "F000001",
+          "top1_score": 90.53,
+          "top3": [
+            "F000001",
+            "F000005",
+            "F000013"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000002",
+          "true_found_id": "F000002",
+          "has_true_match": true,
+          "top1": "F000002",
+          "top1_score": 94.54,
+          "top3": [
+            "F000002",
+            "F000021",
+            "F000003"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000003",
+          "true_found_id": "F000003",
+          "has_true_match": true,
+          "top1": "F000003",
+          "top1_score": 92.56,
+          "top3": [
+            "F000003",
+            "F000010",
+            "F000023"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000004",
+          "true_found_id": "F000004",
+          "has_true_match": true,
+          "top1": "F000004",
+          "top1_score": 93.95,
+          "top3": [
+            "F000004",
+            "F000028",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000005",
+          "true_found_id": "F000005",
+          "has_true_match": true,
+          "top1": "F000005",
+          "top1_score": 93.45,
+          "top3": [
+            "F000005",
+            "F000001",
+            "F000026"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000006",
+          "true_found_id": "F000006",
+          "has_true_match": true,
+          "top1": "F000006",
+          "top1_score": 93.86,
+          "top3": [
+            "F000006",
+            "F000035",
+            "F000038"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000007",
+          "true_found_id": "F000007",
+          "has_true_match": true,
+          "top1": "F000007",
+          "top1_score": 88.82,
+          "top3": [
+            "F000007",
+            "F000020",
+            "F000044"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000008",
+          "true_found_id": "F000008",
+          "has_true_match": true,
+          "top1": "F000008",
+          "top1_score": 88.05,
+          "top3": [
+            "F000008",
+            "F000020",
+            "F000021"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000009",
+          "true_found_id": "F000009",
+          "has_true_match": true,
+          "top1": "F000009",
+          "top1_score": 90.8,
+          "top3": [
+            "F000009",
+            "F000026",
+            "F000005"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000010",
+          "true_found_id": "F000010",
+          "has_true_match": true,
+          "top1": "F000010",
+          "top1_score": 90.16,
+          "top3": [
+            "F000010",
+            "F000040",
+            "F000027"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000011",
+          "true_found_id": "F000011",
+          "has_true_match": true,
+          "top1": "F000011",
+          "top1_score": 92.37,
+          "top3": [
+            "F000011",
+            "F000018",
+            "F000005"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000012",
+          "true_found_id": "F000012",
+          "has_true_match": true,
+          "top1": "F000012",
+          "top1_score": 90.76,
+          "top3": [
+            "F000012",
+            "F000007",
+            "F000037"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000013",
+          "true_found_id": "F000013",
+          "has_true_match": true,
+          "top1": "F000013",
+          "top1_score": 91.23,
+          "top3": [
+            "F000013",
+            "F000001",
+            "F000005"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000014",
+          "true_found_id": "F000014",
+          "has_true_match": true,
+          "top1": "F000014",
+          "top1_score": 96.04,
+          "top3": [
+            "F000014",
+            "F000050",
+            "F000015"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000015",
+          "true_found_id": "F000015",
+          "has_true_match": true,
+          "top1": "F000015",
+          "top1_score": 91.01,
+          "top3": [
+            "F000015",
+            "F000009",
+            "F000016"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000016",
+          "true_found_id": "F000016",
+          "has_true_match": true,
+          "top1": "F000016",
+          "top1_score": 92.77,
+          "top3": [
+            "F000016",
+            "F000038",
+            "F000035"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000017",
+          "true_found_id": "F000017",
+          "has_true_match": true,
+          "top1": "F000017",
+          "top1_score": 91.51,
+          "top3": [
+            "F000017",
+            "F000024",
+            "F000015"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000018",
+          "true_found_id": "F000018",
+          "has_true_match": true,
+          "top1": "F000018",
+          "top1_score": 89.64,
+          "top3": [
+            "F000018",
+            "F000011",
+            "F000029"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000019",
+          "true_found_id": "F000019",
+          "has_true_match": true,
+          "top1": "F000019",
+          "top1_score": 93.33,
+          "top3": [
+            "F000019",
+            "F000008",
+            "F000033"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000020",
+          "true_found_id": "F000020",
+          "has_true_match": true,
+          "top1": "F000020",
+          "top1_score": 90.01,
+          "top3": [
+            "F000020",
+            "F000008",
+            "F000022"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000021",
+          "true_found_id": "F000021",
+          "has_true_match": true,
+          "top1": "F000021",
+          "top1_score": 92.53,
+          "top3": [
+            "F000021",
+            "F000010",
+            "F000016"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000022",
+          "true_found_id": "F000022",
+          "has_true_match": true,
+          "top1": "F000022",
+          "top1_score": 87.33,
+          "top3": [
+            "F000022",
+            "F000015",
+            "F000020"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000023",
+          "true_found_id": "F000023",
+          "has_true_match": true,
+          "top1": "F000023",
+          "top1_score": 95.32,
+          "top3": [
+            "F000023",
+            "F000033",
+            "F000043"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000024",
+          "true_found_id": "F000024",
+          "has_true_match": true,
+          "top1": "F000024",
+          "top1_score": 92.56,
+          "top3": [
+            "F000024",
+            "F000017",
+            "F000020"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000025",
+          "true_found_id": "F000025",
+          "has_true_match": true,
+          "top1": "F000025",
+          "top1_score": 91.92,
+          "top3": [
+            "F000025",
+            "F000039",
+            "F000022"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000026",
+          "true_found_id": "F000026",
+          "has_true_match": true,
+          "top1": "F000026",
+          "top1_score": 89.83,
+          "top3": [
+            "F000026",
+            "F000005",
+            "F000009"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000027",
+          "true_found_id": "F000027",
+          "has_true_match": true,
+          "top1": "F000027",
+          "top1_score": 93.97,
+          "top3": [
+            "F000027",
+            "F000010",
+            "F000040"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000028",
+          "true_found_id": "F000028",
+          "has_true_match": true,
+          "top1": "F000028",
+          "top1_score": 89.28,
+          "top3": [
+            "F000028",
+            "F000009",
+            "F000050"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000029",
+          "true_found_id": "F000029",
+          "has_true_match": true,
+          "top1": "F000029",
+          "top1_score": 85.97,
+          "top3": [
+            "F000029",
+            "F000042",
+            "F000011"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000030",
+          "true_found_id": "F000030",
+          "has_true_match": true,
+          "top1": "F000030",
+          "top1_score": 95.5,
+          "top3": [
+            "F000030",
+            "F000032",
+            "F000050"
+          ],
+          "top1_correct": true,
+          "top3_correct": true,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000031",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 71.43,
+          "top3": [
+            "F000007",
+            "F000044",
+            "F000043"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000032",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000024",
+          "top1_score": 62.4,
+          "top3": [
+            "F000024",
+            "F000003",
+            "F000018"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000033",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 72.98,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000032"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000034",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000028",
+          "top1_score": 52.69,
+          "top3": [
+            "F000028",
+            "F000019",
+            "F000009"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000035",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000041",
+          "top1_score": 69.84,
+          "top3": [
+            "F000041",
+            "F000032",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000036",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000021",
+          "top1_score": 48.64,
+          "top3": [
+            "F000021",
+            "F000040",
+            "F000008"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000037",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000020",
+          "top1_score": 49.1,
+          "top3": [
+            "F000020",
+            "F000008",
+            "F000022"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000038",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000045",
+          "top1_score": 67.63,
+          "top3": [
+            "F000045",
+            "F000048",
+            "F000049"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000039",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 75.33,
+          "top3": [
+            "F000050",
+            "F000014",
+            "F000028"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000040",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000050",
+          "top1_score": 58.9,
+          "top3": [
+            "F000050",
+            "F000032",
+            "F000044"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000041",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000008",
+          "top1_score": 44.73,
+          "top3": [
+            "F000008",
+            "F000024",
+            "F000022"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000042",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000032",
+          "top1_score": 39.07,
+          "top3": [
+            "F000032",
+            "F000008",
+            "F000024"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000043",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000041",
+          "top1_score": 81.24,
+          "top3": [
+            "F000041",
+            "F000037",
+            "F000026"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000044",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000034",
+          "top1_score": 70.65,
+          "top3": [
+            "F000034",
+            "F000023",
+            "F000029"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000045",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000030",
+          "top1_score": 71.18,
+          "top3": [
+            "F000030",
+            "F000032",
+            "F000005"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000046",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 61.81,
+          "top3": [
+            "F000007",
+            "F000033",
+            "F000019"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000047",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000008",
+          "top1_score": 58.37,
+          "top3": [
+            "F000008",
+            "F000046",
+            "F000019"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000048",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000022",
+          "top1_score": 57.85,
+          "top3": [
+            "F000022",
+            "F000015",
+            "F000013"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        },
+        {
+          "lost_id": "L000049",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000007",
+          "top1_score": 73.57,
+          "top3": [
+            "F000007",
+            "F000019",
+            "F000044"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": true
+        },
+        {
+          "lost_id": "L000050",
+          "true_found_id": null,
+          "has_true_match": false,
+          "top1": "F000022",
+          "top1_score": 57.56,
+          "top3": [
+            "F000022",
+            "F000039",
+            "F000017"
+          ],
+          "top1_correct": false,
+          "top3_correct": false,
+          "false_positive": false
+        }
+      ]
+    }
+  }
+}

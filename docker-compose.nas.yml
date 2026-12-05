@@ -1,0 +1,35 @@
+# docker compose -f docker-compose.yml -f docker-compose.nas.yml up -d --build
+name: liyuan-finder-nas
+
+services:
+  finder:
+    ports: !reset []
+    environment:
+      APP_PUBLIC_HTTPS: "1"
+      APP_ACCESS_PASSWORD: ${APP_ACCESS_PASSWORD:?Set APP_ACCESS_PASSWORD in .env}
+      APP_SESSION_SECRET: ${APP_SESSION_SECRET:?Set APP_SESSION_SECRET in .env}
+      CLOUDFLARE_TUNNEL_TOKEN: ""
+      FINDER_DASHSCOPE_CALLS_PER_MINUTE: "${FINDER_DASHSCOPE_CALLS_PER_MINUTE:-12}"
+      FINDER_AMAP_CALLS_PER_MINUTE: "${FINDER_AMAP_CALLS_PER_MINUTE:-60}"
+
+  cloudflared:
+    image: cloudflare/cloudflared:${CLOUDFLARED_TAG:-latest}
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN:?Set CLOUDFLARE_TUNNEL_TOKEN in .env}
+      TUNNEL_EDGE_IP_VERSION: "${CLOUDFLARE_EDGE_IP_VERSION:-4}"
+      TUNNEL_TRANSPORT_PROTOCOL: "${CLOUDFLARE_TUNNEL_PROTOCOL:-auto}"
+    networks:
+      - finder-net
+    depends_on:
+      finder:
+        condition: service_healthy
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+networks:
+  finder-net:
+    enable_ipv6: ${CLOUDFLARE_DOCKER_IPV6:-false}

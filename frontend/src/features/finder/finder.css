@@ -1,0 +1,12 @@
+/* 校园离线示意图底纸：克制的建筑制图纸质感 */
+.finder-map-sheet {
+  background:
+    radial-gradient(ellipse 26% 24% at 17% 54%, rgba(168, 200, 210, 0.28) 0%, transparent 72%),
+    radial-gradient(ellipse 30% 24% at 74% 26%, rgba(176, 198, 174, 0.24) 0%, transparent 74%),
+    radial-gradient(ellipse 28% 22% at 24% 82%, rgba(176, 198, 174, 0.18) 0%, transparent 72%),
+    linear-gradient(20deg, transparent 48.5%, rgba(255, 255, 255, 0.85) 48.5% 50.2%, transparent 50.2%),
+    linear-gradient(148deg, transparent 54.5%, rgba(255, 255, 255, 0.8) 54.5% 56.2%, transparent 56.2%),
+    repeating-linear-gradient(90deg, transparent 0 39px, rgba(24, 24, 27, 0.035) 39px 40px),
+    repeating-linear-gradient(0deg, transparent 0 39px, rgba(24, 24, 27, 0.035) 39px 40px),
+    #f6f5f2;
+}

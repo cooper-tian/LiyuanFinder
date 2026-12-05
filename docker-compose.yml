@@ -1,0 +1,31 @@
+services:
+  finder:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LIYUAN_DATA_MODE: formal
+      LIYUAN_FINDER_DEMO: ${LIYUAN_FINDER_DEMO:-0}
+    ports:
+      - "${LIYUAN_BIND_ADDRESS:-127.0.0.1}:${LIYUAN_HTTP_PORT:-8000}:8000"
+    volumes:
+      - finder-db:/app/data
+      - finder-media:/app/images
+      - finder-cache:/app/.cache
+    networks:
+      - finder-net
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  finder-net:
+    driver: bridge
+
+volumes:
+  finder-db:
+  finder-media:
+  finder-cache:

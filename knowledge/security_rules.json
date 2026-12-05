@@ -1,0 +1,52 @@
+{
+  "version": "2026-11-28",
+  "note": "重复登记检测与防冒领策略的唯一配置来源。修改阈值即改变脚本行为，便于审计。",
+  "duplicate_detection": {
+    "weights": {
+      "category": 0.35,
+      "color": 0.15,
+      "location": 0.25,
+      "time": 0.15,
+      "description": 0.10
+    },
+    "high_threshold": 90.0,
+    "possible_threshold": 75.0,
+    "candidate_limit": 5,
+    "scan_window_days": 30,
+    "time_rules": {
+      "same_moment_hours": 2.0,
+      "same_day": 0.75,
+      "within_day_hours": 24.0,
+      "within_day_score": 0.5,
+      "within_window_score": 0.25
+    },
+    "auto_merge": false,
+    "auto_delete": false
+  },
+  "claim_verification": {
+    "attempt_limit": 5,
+    "attempt_window_hours": 24,
+    "match_threshold": 0.75,
+    "max_questions": 5,
+    "question_policy": {
+      "forbid_closed_question": true,
+      "forbid_answer_in_question": true,
+      "forbid_answer_in_public_text": true,
+      "forbid_generic_answer": true,
+      "weak_answer_length": 2,
+      "closed_markers": ["是否", "是不是", "有没有", "对不对", "能不能", "会不会", "吗", "嘛"],
+      "generic_answers": ["是", "否", "对", "错", "有", "没有", "无", "是的", "不是", "yes", "no", "不知道"]
+    },
+    "anomaly_rules": {
+      "alias_threshold": 3,
+      "rapid_retry_seconds": 30,
+      "consecutive_weak_threshold": 3
+    }
+  },
+  "claim_review": {
+    "require_staff_token": true,
+    "handover_requires_approved": true,
+    "reject_self_asserted_admin": true,
+    "final_statuses": ["approved", "rejected", "handed_over"]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "data_label": "荔园寻物通 自适应匹配权重知识库（课程演示用）",
+  "note": "按物品类别配置差异化匹配权重。每个权重配置的各因素之和必须为 1。因素：category(类别)、color(颜色)、location(地点)、time(时间)、brand(品牌)、description(语义描述)、image(图片相似度)。image 使用 CLIP 图像编码器；缺失/损坏图片时该维度不计入分母；缺失的非图片维度不贡献分值，分母仍沿用全部非图片权重，绝不生成虚假图片相似度。",
+  "default": "其他物品",
+  "categories": {
+    "电子产品": {
+      "weights": {
+        "category": 0.28,
+        "color": 0.1,
+        "location": 0.15,
+        "time": 0.1,
+        "brand": 0.17,
+        "description": 0.1,
+        "image": 0.1
+      },
+      "reason": "电子产品的品牌与型号是强区分特征（如 iPhone 与华为、AirPods 与普通耳机），类别细粒度高，故提高类别、品牌与语义描述权重，降低颜色与时间权重。"
+    },
+    "雨伞": {
+      "weights": {
+        "category": 0.18,
+        "color": 0.24,
+        "location": 0.2,
+        "time": 0.08,
+        "brand": 0.03,
+        "description": 0.17,
+        "image": 0.1
+      },
+      "reason": "雨伞常被遗忘在特定地点且外观颜色/图案是主要区分特征，品牌区分度低，故提高颜色、地点与外观描述权重。"
+    },
+    "书籍": {
+      "weights": {
+        "category": 0.26,
+        "color": 0.05,
+        "location": 0.14,
+        "time": 0.1,
+        "brand": 0.02,
+        "description": 0.33,
+        "image": 0.1
+      },
+      "reason": "书籍/教材靠书名、科目、署名等语义描述区分，颜色与品牌几乎无区分度，故大幅提高语义描述与类别权重。"
+    },
+    "箱包": {
+      "weights": {
+        "category": 0.2,
+        "color": 0.22,
+        "location": 0.16,
+        "time": 0.08,
+        "brand": 0.08,
+        "description": 0.16,
+        "image": 0.1
+      },
+      "reason": "箱包外观（颜色、材质、款式）是主要区分特征，品牌次之，故提高颜色与描述权重。"
+    },
+    "证件卡片": {
+      "weights": {
+        "category": 0.34,
+        "color": 0.04,
+        "location": 0.12,
+        "time": 0.1,
+        "brand": 0.02,
+        "description": 0.28,
+        "image": 0.1
+      },
+      "reason": "证件卡片种类（校园卡/身份证/学生证）与卡面描述是唯一可靠的区分依据，类别错误即不可能匹配，故类别与描述权重极高。"
+    },
+    "生活用品": {
+      "weights": {
+        "category": 0.2,
+        "color": 0.18,
+        "location": 0.18,
+        "time": 0.1,
+        "brand": 0.08,
+        "description": 0.16,
+        "image": 0.1
+      },
+      "reason": "生活用品外观与颜色较重要，地点和时间提供辅助线索，权重较为均衡。"
+    },
+    "体育用品": {
+      "weights": {
+        "category": 0.24,
+        "color": 0.12,
+        "location": 0.18,
+        "time": 0.08,
+        "brand": 0.1,
+        "description": 0.18,
+        "image": 0.1
+      },
+      "reason": "体育用品靠品类、品牌（球/拍品牌）与外观描述区分，地点提供辅助线索。"
+    },
+    "学习用品": {
+      "weights": {
+        "category": 0.24,
+        "color": 0.08,
+        "location": 0.14,
+        "time": 0.1,
+        "brand": 0.06,
+        "description": 0.28,
+        "image": 0.1
+      },
+      "reason": "学习用品（教材、笔记本、文具）靠类别与外观/内容描述区分，颜色与品牌区分度低。"
+    },
+    "衣物饰品": {
+      "weights": {
+        "category": 0.18,
+        "color": 0.22,
+        "location": 0.14,
+        "time": 0.08,
+        "brand": 0.1,
+        "description": 0.18,
+        "image": 0.1
+      },
+      "reason": "衣物饰品外观（颜色、款式）与品牌是主要区分特征。"
+    },
+    "其他物品": {
+      "weights": {
+        "category": 0.2,
+        "color": 0.15,
+        "location": 0.18,
+        "time": 0.1,
+        "brand": 0.07,
+        "description": 0.2,
+        "image": 0.1
+      },
+      "reason": "兜底配置：未知类别采用均衡权重，兼顾各维度线索。"
+    }
+  },
+  "subcategory_overrides": {
+    "雨伞": "雨伞",
+    "教材": "书籍",
+    "纸质笔记本": "书籍",
+    "校园卡": "证件卡片"
+  },
+  "image_available": true,
+  "image_note": "图片相似度使用 openai/clip-vit-base-patch32 图像编码器与余弦相似度；仅当双方记录都关联了有效图片时参与评分，缺失或损坏图片返回不可用状态，不按相似度 0 计算。"
+}

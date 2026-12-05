@@ -1,0 +1,8 @@
+# 荔园寻物通 FastAPI BFF 生产依赖（与 scripts/ 共用，无需本地 PyTorch）
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+python-multipart>=0.0.9
+Pillow>=10.0
+matplotlib>=3.8,<4.0
+openai>=1.30,<2.0
+python-dotenv>=1.0

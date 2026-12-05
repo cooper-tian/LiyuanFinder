@@ -1,0 +1,1472 @@
+{
+  "data_label": "深圳大学校园地点知识库（课程演示用；verified=true 条目依据学校官网等公开来源核实，verified=false 为待确认，使用前需人工复核）",
+  "disclaimer": "本知识库按校区-区域-建筑-楼层层级组织，仅收录名称与别名信息，不包含建筑坐标、距离等空间数据，未编造任何空间数值；楼层信息仅汇典楼经图书馆官网核实，其余标记待确认。",
+  "naming_history": "2019年9月5日深大校发[2019]220号文件统一重新命名四大校区及47处校门、广场、道路、楼宇与景观：后海校区改名粤海校区、西丽校区改名丽湖校区；北图改名汇典楼、南图改名汇智楼、文科楼改名汇文楼、教学楼改名汇紫楼、科技楼改名汇星楼、行政楼改名汇元楼。",
+  "sources": [
+    {
+      "name": "深圳大学图书馆官网-图书馆简介",
+      "url": "https://www.lib.szu.edu.cn/about/introduction/brief",
+      "accessed": "2026-11-26"
+    },
+    {
+      "name": "深圳大学图书馆官网-阅览室分布",
+      "url": "https://www.lib.szu.edu.cn/space-and-facilities/rooms",
+      "accessed": "2026-11-26"
+    },
+    {
+      "name": "深圳大学丽湖校区管理办公室《关于设立校园失物招领处的通知》（2024-04-12）",
+      "url": "https://lihu.szu.edu.cn/info/1013/1088.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "name": "深圳大学法学院《深大生活指南》（2024）",
+      "url": "https://law.szu.edu.cn/info/1724/30698.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "name": "深大校发[2019]220号建筑改名文件（经媒体报道转录）",
+      "url": "http://wx.ihwrm.com/baokan/article/info.html?baokan_id=1478&doc_id=3231515",
+      "accessed": "2026-11-26"
+    },
+    {
+      "name": "读特新闻《荔园建筑-俯瞰丽湖，惊现北斗七星？》",
+      "url": "https://www.dutenews.com/cmdetail/389367",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "campuses": [
+    {
+      "name": "粤海校区",
+      "short_name": "粤海",
+      "aliases": [
+        "后海校区",
+        "粤海校区",
+        "深大本部",
+        "主校区",
+        "沧海校区"
+      ],
+      "address_note": "深圳市南山区南海大道3688号（来源：深圳本地宝整理的学校公开参观信息，具体以学校公布为准）",
+      "verified": true,
+      "source": "深大校发[2019]220号：原后海校区改名粤海校区",
+      "zones": [
+        {
+          "name": "图书馆区",
+          "aliases": [],
+          "buildings": [
+            {
+              "name": "汇典楼",
+              "full_name": "深圳大学图书馆北馆（汇典楼）",
+              "aliases": [
+                "北馆",
+                "图书馆北馆",
+                "北图",
+                "图书馆",
+                "校图书馆",
+                "图书馆总馆"
+              ],
+              "floors": [
+                "负一楼",
+                "一楼",
+                "二楼",
+                "五楼"
+              ],
+              "floors_note": "负一楼为密集库；一楼为中文文学图书室与学习空间；二楼为学习空间；五楼为自然科学书库（南馆修缮期间临时书库）。来源：图书馆官网《阅览室分布》",
+              "verified": true,
+              "source": "深圳大学图书馆官网《图书馆简介》《阅览室分布》",
+              "notes": "原图书馆北馆，1986年启用，文科馆；南馆修缮期间为主要开放馆舍",
+              "id": "YH-Z01-B01",
+              "zone": "图书馆区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "汇智楼",
+              "full_name": "深圳大学图书馆南馆（汇智楼）",
+              "aliases": [
+                "南馆",
+                "图书馆南馆",
+                "南图"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认（外文书库位于南馆附楼五楼，其余楼层待核实）",
+              "verified": true,
+              "source": "深圳大学图书馆官网《图书馆简介》；深大校发[2019]220号",
+              "notes": "原图书馆南馆，2009年启用，理科馆；据图书馆官网正在修缮中，仅提供自习服务",
+              "id": "YH-Z01-B02",
+              "zone": "图书馆区",
+              "campus": "粤海校区"
+            }
+          ],
+          "code": "YH-Z01"
+        },
+        {
+          "name": "教学区",
+          "aliases": [
+            "教学楼区"
+          ],
+          "buildings": [
+            {
+              "name": "汇文楼",
+              "full_name": "粤海校区汇文楼",
+              "aliases": [
+                "文科楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认（公众号资料提及H3-100等房间，未核实）",
+              "verified": true,
+              "source": "深大校发[2019]220号：原文科楼改名汇文楼",
+              "notes": "",
+              "id": "YH-Z02-B01",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "汇紫楼",
+              "full_name": "粤海校区汇紫楼",
+              "aliases": [
+                "教学楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深大校发[2019]220号：原教学楼改名汇紫楼",
+              "notes": "",
+              "id": "YH-Z02-B02",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "汇星楼",
+              "full_name": "粤海校区汇星楼",
+              "aliases": [
+                "科技楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深大校发[2019]220号：原科技楼改名汇星楼",
+              "notes": "校园高地标志性建筑",
+              "id": "YH-Z02-B03",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "汇元楼",
+              "full_name": "粤海校区汇元楼",
+              "aliases": [
+                "行政楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深大校发[2019]220号：原行政楼改名汇元楼",
+              "notes": "",
+              "id": "YH-Z02-B04",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "汇德楼",
+              "full_name": "粤海校区汇德楼（师范学院）",
+              "aliases": [
+                "师范学院",
+                "师范学院楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "荔园丽事公众号整理（提及汇德楼A306），待学校官网核实",
+              "notes": "待确认",
+              "id": "YH-Z02-B05",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "致腾楼",
+              "full_name": "粤海校区致腾楼",
+              "aliases": [
+                "致腾楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学继续教育学院官网课程表说明：教室“致腾楼103”位于粤海校区致腾楼",
+              "notes": "用于教室编号定位；与理工楼（致理楼）是否为同一楼群待核",
+              "id": "YH-Z02-B06",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "致理楼",
+              "full_name": "粤海校区致理楼（理工楼，南区教学科研楼）",
+              "aliases": [
+                "理工楼",
+                "致理楼"
+              ],
+              "floors": [],
+              "floors_note": "楼群代号 L1–L7，各栋楼层信息待确认",
+              "verified": false,
+              "source": "百度百科“理工楼”词条：L1–L7 栋，别称致理楼（非学校官网，待核）",
+              "notes": "待确认：与继续教育学院“L7 为致艺楼”的说法存在冲突，使用前需人工复核",
+              "id": "YH-Z02-B07",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "致信楼",
+              "full_name": "粤海校区致信楼",
+              "aliases": [
+                "致信楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "深圳大学官方微信公众号《走，去深大》校园风光图注出现“致信楼”（仅名称，无位置信息）",
+              "notes": "待确认：仅有名称依据",
+              "id": "YH-Z02-B08",
+              "zone": "教学区",
+              "campus": "粤海校区"
+            }
+          ],
+          "code": "YH-Z02"
+        },
+        {
+          "name": "学生生活区",
+          "aliases": [
+            "生活区",
+            "宿舍区",
+            "西南学生区"
+          ],
+          "buildings": [
+            {
+              "name": "聚翰斋",
+              "full_name": "粤海校区聚翰斋（学生宿舍）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料的荔园小巴路线图，待学校官网核实",
+              "notes": "待确认：学生宿舍",
+              "id": "YH-Z03-B01",
+              "zone": "学生生活区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "乔梧阁",
+              "full_name": "粤海校区乔梧阁（学生宿舍）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料的荔园小巴路线图，待学校官网核实",
+              "notes": "待确认：学生宿舍",
+              "id": "YH-Z03-B02",
+              "zone": "学生生活区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "朝夕楼",
+              "full_name": "粤海校区朝夕楼（学生宿舍）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料的荔园小巴路线图，待学校官网核实",
+              "notes": "待确认：学生宿舍",
+              "id": "YH-Z03-B03",
+              "zone": "学生生活区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "石头坞",
+              "full_name": "粤海校区石头坞（学生活动中心）",
+              "aliases": [
+                "学生活动中心"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "《深圳大学报》报道曾在此设学生会失物招领中心（石头坞202），现状待确认",
+              "notes": "待确认",
+              "id": "YH-Z03-B04",
+              "zone": "学生生活区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "西苑宿舍区",
+              "full_name": "粤海校区西苑宿舍区",
+              "aliases": [
+                "西苑",
+                "西苑宿舍"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》交通指引：桂庙新村公交站附近有“立业门、西苑宿舍区、凯风餐厅”",
+              "notes": "位于校园西南侧（桂庙新村方向）",
+              "id": "YH-Z03-B05",
+              "zone": "学生生活区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "南区宿舍",
+              "full_name": "粤海校区南区学生宿舍",
+              "aliases": [
+                "南区学生宿舍"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "百度百科“理工楼”词条提及“与南区宿舍一致”的建筑风格（非学校官网，待核）",
+              "notes": "待确认：位于南区，紧邻理工楼（致理楼）",
+              "id": "YH-Z03-B06",
+              "zone": "学生生活区",
+              "campus": "粤海校区"
+            }
+          ],
+          "code": "YH-Z03"
+        },
+        {
+          "name": "餐饮区",
+          "aliases": [
+            "食堂区"
+          ],
+          "buildings": [
+            {
+              "name": "食堂",
+              "full_name": "粤海校区食堂（通用指称）",
+              "aliases": [
+                "餐厅",
+                "饭堂"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "项目自定义的通用指称，用于粗粒度登记与匹配",
+              "notes": "通用指称：用户未指明具体餐厅时使用，具体餐厅见同区其他条目",
+              "id": "YH-Z04-B01",
+              "zone": "餐饮区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "听山餐厅",
+              "full_name": "粤海校区听山餐厅",
+              "aliases": [
+                "听山食堂"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "深圳本地宝与维基式聚合资料，待学校官网核实",
+              "notes": "待确认",
+              "id": "YH-Z04-B02",
+              "zone": "餐饮区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "凯风餐厅",
+              "full_name": "粤海校区凯风餐厅（新西南餐厅）",
+              "aliases": [
+                "新西南餐厅",
+                "西南餐厅"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料，待学校官网核实",
+              "notes": "待确认",
+              "id": "YH-Z04-B03",
+              "zone": "餐饮区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "荔山餐厅",
+              "full_name": "粤海校区荔山餐厅",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料，待学校官网核实",
+              "notes": "待确认：东区餐厅",
+              "id": "YH-Z04-B04",
+              "zone": "餐饮区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "听荔餐厅",
+              "full_name": "粤海校区听荔餐厅",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料，待学校官网核实",
+              "notes": "待确认：西北区餐厅",
+              "id": "YH-Z04-B05",
+              "zone": "餐饮区",
+              "campus": "粤海校区"
+            }
+          ],
+          "code": "YH-Z04"
+        },
+        {
+          "name": "运动区",
+          "aliases": [
+            "体育区"
+          ],
+          "buildings": [
+            {
+              "name": "元平体育馆",
+              "full_name": "粤海校区元平体育馆",
+              "aliases": [
+                "体育馆"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料与本地宝，待学校官网核实",
+              "notes": "待确认",
+              "id": "YH-Z05-B01",
+              "zone": "运动区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "田径运动场",
+              "full_name": "粤海校区田径运动场",
+              "aliases": [
+                "运动场",
+                "操场",
+                "足球场"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料与本地宝，待学校官网核实",
+              "notes": "待确认",
+              "id": "YH-Z05-B02",
+              "zone": "运动区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "游泳馆",
+              "full_name": "粤海校区游泳馆",
+              "aliases": [
+                "游泳池"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料，待学校官网核实",
+              "notes": "待确认",
+              "id": "YH-Z05-B03",
+              "zone": "运动区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "元平体育场",
+              "full_name": "粤海校区元平体育场",
+              "aliases": [
+                "元平运动场"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》入校参观指南：粤海校区从立功门进，停在元平体育场停车场",
+              "notes": "与元平体育馆相邻，田径场看台所在",
+              "id": "YH-Z05-B04",
+              "zone": "运动区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "高尔夫球场",
+              "full_name": "粤海校区高尔夫球场",
+              "aliases": [
+                "高尔夫练习场"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》：深大北门公交站附近有“立功门、高尔夫球场、小球馆、元平体育馆”",
+              "notes": "校园北侧",
+              "id": "YH-Z05-B05",
+              "zone": "运动区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "小球馆",
+              "full_name": "粤海校区小球馆",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》：深大北门公交站附近有“小球馆”",
+              "notes": "校园北侧，邻近元平体育馆",
+              "id": "YH-Z05-B06",
+              "zone": "运动区",
+              "campus": "粤海校区"
+            }
+          ],
+          "code": "YH-Z05"
+        },
+        {
+          "name": "景观与公共区",
+          "aliases": [
+            "景观区"
+          ],
+          "buildings": [
+            {
+              "name": "文山湖",
+              "full_name": "粤海校区文山湖",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学图书馆官网文章提及（文山湖畔）",
+              "notes": "分上下湖",
+              "id": "YH-Z06-B01",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "杜鹃山",
+              "full_name": "粤海校区杜鹃山",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学图书馆官网文章提及（杜鹃山下）",
+              "notes": "",
+              "id": "YH-Z06-B02",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "时光广场",
+              "full_name": "粤海校区时光广场（正门广场）",
+              "aliases": [
+                "正门广场"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "深大校发[2019]220号（经媒体转录）与本地宝，待官网核实",
+              "notes": "待确认",
+              "id": "YH-Z06-B03",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "天人广场",
+              "full_name": "粤海校区天人广场",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "深圳本地宝（位于图书馆南北馆之间），待官网核实",
+              "notes": "待确认",
+              "id": "YH-Z06-B04",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "致艺楼",
+              "full_name": "粤海校区致艺楼",
+              "aliases": [
+                "洞洞楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "深圳本地宝（网红打卡建筑），待官网核实",
+              "notes": "待确认",
+              "id": "YH-Z06-B05",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "校医院",
+              "full_name": "粤海校区校医院",
+              "aliases": [
+                "医务室"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基式聚合资料，待学校官网核实",
+              "notes": "待确认",
+              "id": "YH-Z06-B06",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "演会中心",
+              "full_name": "粤海校区演会中心",
+              "aliases": [
+                "演会厅"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》：深圳大学公交站附近有“立德门、演会中心、汇德楼、汇元楼、图书馆”",
+              "notes": "",
+              "id": "YH-Z06-B07",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "档案馆",
+              "full_name": "粤海校区档案馆",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》校园风光图注出现“档案馆”",
+              "notes": "",
+              "id": "YH-Z06-B08",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "星空广场",
+              "full_name": "粤海校区星空广场",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》校园风光图注出现“星空广场”",
+              "notes": "",
+              "id": "YH-Z06-B09",
+              "zone": "景观与公共区",
+              "campus": "粤海校区"
+            }
+          ],
+          "code": "YH-Z06"
+        },
+        {
+          "name": "校门区",
+          "aliases": [],
+          "buildings": [
+            {
+              "name": "立德门",
+              "full_name": "粤海校区立德门（正门）",
+              "aliases": [
+                "正门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原正门改名立德门",
+              "notes": "",
+              "id": "YH-Z07-B01",
+              "zone": "校门区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "立功门",
+              "full_name": "粤海校区立功门（北门）",
+              "aliases": [
+                "北门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原北门改名立功门",
+              "notes": "邻近深大地铁站",
+              "id": "YH-Z07-B02",
+              "zone": "校门区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "立言门",
+              "full_name": "粤海校区立言门（南门）",
+              "aliases": [
+                "南门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原南门改名立言门",
+              "notes": "",
+              "id": "YH-Z07-B03",
+              "zone": "校门区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "立业门",
+              "full_name": "粤海校区立业门（西南门方向）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》：桂庙新村公交站附近有“立业门”",
+              "notes": "邻近桂庙新村、西苑宿舍区",
+              "id": "YH-Z07-B04",
+              "zone": "校门区",
+              "campus": "粤海校区"
+            },
+            {
+              "name": "致远门",
+              "full_name": "粤海校区致远门（南区）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学官方微信公众号《走，去深大》：9号线深大南站B出口→粤海校区南区致远门（步行约5分钟）",
+              "notes": "南区出入口，邻近理工楼（致理楼）",
+              "id": "YH-Z07-B05",
+              "zone": "校门区",
+              "campus": "粤海校区"
+            }
+          ],
+          "code": "YH-Z07"
+        }
+      ],
+      "code": "YH"
+    },
+    {
+      "name": "丽湖校区",
+      "short_name": "丽湖",
+      "aliases": [
+        "西丽校区",
+        "丽湖校区",
+        "西丽"
+      ],
+      "address_note": "深圳市南山区西丽大学城片区（来源：百度百科词条，具体门牌以学校公布为准）",
+      "verified": true,
+      "source": "深大校发[2019]220号：原西丽校区改名丽湖校区",
+      "zones": [
+        {
+          "name": "图书馆区",
+          "aliases": [],
+          "buildings": [
+            {
+              "name": "启明楼",
+              "full_name": "深圳大学丽湖校区中央图书馆（启明楼）",
+              "aliases": [
+                "中央图书馆",
+                "丽湖图书馆",
+                "丽湖馆",
+                "图书馆"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学图书馆官网《图书馆简介》：丽湖校区启明楼（丽湖馆）2022年10月15日全面启用",
+              "notes": "丽湖校区标志性建筑",
+              "id": "LH-Z01-B01",
+              "zone": "图书馆区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "一期图书馆",
+              "full_name": "丽湖校区一期图书馆",
+              "aliases": [
+                "丽湖一期图书馆",
+                "老图书馆"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：丽湖校区共有两个图书馆，一是一期图书馆，二是中央图书馆启明楼；一期图书馆靠近一期宿舍",
+              "notes": "与启明楼（中央图书馆）为两处不同馆舍，勿混用",
+              "id": "LH-Z01-B02",
+              "zone": "图书馆区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z01"
+        },
+        {
+          "name": "教学科研区",
+          "aliases": [
+            "教学区"
+          ],
+          "buildings": [
+            {
+              "name": "四方楼",
+              "full_name": "丽湖校区四方楼（教学楼）",
+              "aliases": [
+                "教学楼"
+              ],
+              "floors": [],
+              "floors_note": "官方通知提及四方楼西座107房（临时失物招领点），整体楼层划分待确认",
+              "verified": true,
+              "source": "丽湖校区管理办公室《关于设立校园失物招领处的通知》：四方楼西座107房",
+              "notes": "四栋方形教学楼",
+              "id": "LH-Z02-B01",
+              "zone": "教学科研区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "明德楼",
+              "full_name": "丽湖校区明德楼（经管法院楼群）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》七星建筑群报道，待官网核实",
+              "notes": "待确认",
+              "id": "LH-Z02-B02",
+              "zone": "教学科研区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "明理楼",
+              "full_name": "丽湖校区明理楼（经管法院楼群）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》七星建筑群报道，待官网核实",
+              "notes": "待确认",
+              "id": "LH-Z02-B03",
+              "zone": "教学科研区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "明律楼",
+              "full_name": "丽湖校区明律楼（法学院）",
+              "aliases": [
+                "法学院",
+                "法学院楼"
+              ],
+              "floors": [],
+              "floors_note": "法学院官网提及明律楼301办公室，整体楼层划分待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：到丽湖校区明律楼301办公室报到",
+              "notes": "",
+              "id": "LH-Z02-B04",
+              "zone": "教学科研区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "守信楼",
+              "full_name": "丽湖校区守信楼（化学与环境工程学院楼）",
+              "aliases": [
+                "化环学院楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》七星建筑群报道，待官网核实",
+              "notes": "七星建筑群之一",
+              "id": "LH-Z02-B05",
+              "zone": "教学科研区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "守璞楼",
+              "full_name": "丽湖校区守璞楼（材料学院楼）",
+              "aliases": [
+                "材料学院楼"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》七星建筑群报道，待官网核实",
+              "notes": "七星建筑群之一",
+              "id": "LH-Z02-B06",
+              "zone": "教学科研区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z02"
+        },
+        {
+          "name": "一期生活区",
+          "aliases": [
+            "一期宿舍区",
+            "惟品社区"
+          ],
+          "buildings": [
+            {
+              "name": "风信子",
+              "full_name": "丽湖校区风信子（一期女生宿舍）",
+              "aliases": [
+                "风信子宿舍"
+              ],
+              "floors": [],
+              "floors_note": "官方通知提及风信子1楼钥匙房（失物招领点），整体楼层待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》；丽湖校区管理办公室失物招领通知",
+              "notes": "女生宿舍；1楼设钥匙房失物招领点",
+              "id": "LH-Z03-B01",
+              "zone": "一期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "山楂树",
+              "full_name": "丽湖校区山楂树（一期宿舍）",
+              "aliases": [
+                "山楂树宿舍"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：一期三栋宿舍之一",
+              "notes": "男生宿舍；楼下为采葛餐厅",
+              "id": "LH-Z03-B02",
+              "zone": "一期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "胡杨林",
+              "full_name": "丽湖校区胡杨林（一期宿舍）",
+              "aliases": [
+                "胡杨林宿舍"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：一期三栋宿舍之一",
+              "notes": "男生宿舍",
+              "id": "LH-Z03-B03",
+              "zone": "一期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "采葛餐厅",
+              "full_name": "丽湖校区采葛餐厅（一期）",
+              "aliases": [
+                "采葛食堂"
+              ],
+              "floors": [
+                "一楼",
+                "二楼"
+              ],
+              "floors_note": "共两层（来源：法学院《深大生活指南》），房间分布待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：位于山楂树宿舍楼下，共两层",
+              "notes": "",
+              "id": "LH-Z03-B04",
+              "zone": "一期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "采薇餐厅",
+              "full_name": "丽湖校区采薇餐厅（一期）",
+              "aliases": [
+                "采薇食堂"
+              ],
+              "floors": [
+                "一楼",
+                "二楼"
+              ],
+              "floors_note": "共两层，一楼地方菜系、二楼国际餐厅（来源：法学院《深大生活指南》）",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：位于篮球场对面",
+              "notes": "",
+              "id": "LH-Z03-B05",
+              "zone": "一期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "食堂",
+              "full_name": "丽湖校区食堂（通用指称）",
+              "aliases": [
+                "餐厅",
+                "饭堂"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "项目自定义的通用指称，用于粗粒度登记与匹配",
+              "notes": "通用指称：具体餐厅为采葛/采薇（一期）、伐木/伐檀（二期）",
+              "id": "LH-Z03-B06",
+              "zone": "一期生活区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z03"
+        },
+        {
+          "name": "二期生活区",
+          "aliases": [
+            "二期宿舍区",
+            "洗星社区"
+          ],
+          "buildings": [
+            {
+              "name": "守正楼",
+              "full_name": "丽湖校区守正楼（二期宿舍）",
+              "aliases": [
+                "守正楼A座",
+                "守正楼B座"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：到守正楼A座宿舍业务窗口办理入住",
+              "notes": "综合服务大厅设于此（公众号资料）",
+              "id": "LH-Z04-B01",
+              "zone": "二期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "冬青树",
+              "full_name": "丽湖校区冬青树（二期学生公寓）",
+              "aliases": [
+                "冬青树学生公寓"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "丽湖校区管理办公室《关于设立校园失物招领处的通知》：冬青树学生公寓服务中心",
+              "notes": "设学生公寓服务中心失物招领点",
+              "id": "LH-Z04-B02",
+              "zone": "二期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "梧桐树",
+              "full_name": "丽湖校区梧桐树（二期宿舍）",
+              "aliases": [
+                "梧桐树宿舍"
+              ],
+              "floors": [
+                "一楼",
+                "二楼",
+                "三楼"
+              ],
+              "floors_note": "一至三楼为伐檀餐厅（三楼不常开放，来源：法学院《深大生活指南》），宿舍楼层待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》",
+              "notes": "",
+              "id": "LH-Z04-B03",
+              "zone": "二期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "伐木餐厅",
+              "full_name": "丽湖校区伐木餐厅（二期）",
+              "aliases": [
+                "伐木食堂"
+              ],
+              "floors": [],
+              "floors_note": "官方信息提及二楼水吧、三楼面包坊，整体楼层待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：位于至快体育场旁",
+              "notes": "",
+              "id": "LH-Z04-B04",
+              "zone": "二期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "伐檀餐厅",
+              "full_name": "丽湖校区伐檀餐厅（二期）",
+              "aliases": [
+                "伐檀食堂"
+              ],
+              "floors": [
+                "一楼",
+                "二楼",
+                "三楼"
+              ],
+              "floors_note": "位于梧桐树宿舍楼一至三楼，三楼不常开放（来源：法学院《深大生活指南》）",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》",
+              "notes": "",
+              "id": "LH-Z04-B05",
+              "zone": "二期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "紫罗兰",
+              "full_name": "丽湖校区紫罗兰（二期学生公寓）",
+              "aliases": [
+                "紫罗兰宿舍"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基百科镜像站点“深圳大学丽湖校区”条目：二期洗星社区五栋宿舍为三角梅、紫罗兰、青冈栎、冬青树、梧桐树（非学校官网，待核）",
+              "notes": "待确认",
+              "id": "LH-Z04-B06",
+              "zone": "二期生活区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "青冈栎",
+              "full_name": "丽湖校区青冈栎（二期学生公寓）",
+              "aliases": [
+                "青冈栎宿舍"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "维基百科镜像站点“深圳大学丽湖校区”条目（非学校官网，待核）",
+              "notes": "待确认",
+              "id": "LH-Z04-B07",
+              "zone": "二期生活区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z04"
+        },
+        {
+          "name": "运动区",
+          "aliases": [
+            "体育区"
+          ],
+          "buildings": [
+            {
+              "name": "至畅体育馆",
+              "full_name": "丽湖校区至畅体育馆",
+              "aliases": [
+                "体育馆",
+                "丽湖体育馆"
+              ],
+              "floors": [],
+              "floors_note": "官方通知提及体育馆127房隔间（失物招领室），整体楼层待确认",
+              "verified": true,
+              "source": "读特新闻《荔园建筑》（体育馆-至畅）；丽湖校区失物招领通知（体育馆127房）",
+              "notes": "大台阶下方127房为失物招领室（长期存放）",
+              "id": "LH-Z05-B01",
+              "zone": "运动区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "至快体育场",
+              "full_name": "丽湖校区至快体育场",
+              "aliases": [
+                "体育场",
+                "操场",
+                "足球场"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "读特新闻《荔园建筑》七星建筑群报道",
+              "notes": "标准跑道加足球场",
+              "id": "LH-Z05-B02",
+              "zone": "运动区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "风雨操场",
+              "full_name": "丽湖校区风雨操场（室内球场）",
+              "aliases": [
+                "风雨球场"
+              ],
+              "floors": [],
+              "floors_note": "室内单层，楼层信息不适用",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：至畅体育馆东边就是风雨操场，内含篮球场、排球场和网球场",
+              "notes": "位于至畅体育馆东侧",
+              "id": "LH-Z05-B03",
+              "zone": "运动区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "游泳池",
+              "full_name": "丽湖校区室外游泳池",
+              "aliases": [
+                "南鱼游泳馆",
+                "游泳馆"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：风雨操场北面即是丽湖的室外游泳池；维基条目称“南鱼游泳馆”",
+              "notes": "位于风雨操场北侧，分浅水区与深水区",
+              "id": "LH-Z05-B04",
+              "zone": "运动区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z05"
+        },
+        {
+          "name": "公共服务区",
+          "aliases": [],
+          "buildings": [
+            {
+              "name": "三角梅",
+              "full_name": "丽湖校区三角梅（客服中心）",
+              "aliases": [
+                "客服中心"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "丽湖校区管理办公室《关于设立校园失物招领处的通知》：客服中心（三角梅）",
+              "notes": "除教室宿舍区外其他区域失物暂存点",
+              "id": "LH-Z06-B01",
+              "zone": "公共服务区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "医务室",
+              "full_name": "丽湖校区医务室",
+              "aliases": [
+                "校医院",
+                "丽湖医务室"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": true,
+              "source": "深圳大学法学院《深大生活指南》：丽湖医务室及附近医院介绍",
+              "notes": "",
+              "id": "LH-Z06-B02",
+              "zone": "公共服务区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "文汇礼堂",
+              "full_name": "丽湖校区文汇礼堂（会议中心）",
+              "aliases": [
+                "会议中心"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》七星建筑群报道，待官网核实",
+              "notes": "七星建筑群之一",
+              "id": "LH-Z06-B03",
+              "zone": "公共服务区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "文韬楼",
+              "full_name": "丽湖校区文韬楼（学术交流中心）",
+              "aliases": [
+                "学术交流中心"
+              ],
+              "floors": [],
+              "floors_note": "楼层信息待确认",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》七星建筑群报道，待官网核实",
+              "notes": "七星建筑群之一",
+              "id": "LH-Z06-B04",
+              "zone": "公共服务区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z06"
+        },
+        {
+          "name": "景观与公共区",
+          "aliases": [
+            "景观区"
+          ],
+          "buildings": [
+            {
+              "name": "至月岭",
+              "full_name": "丽湖校区至月岭（自然山体）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》与深大校发[2019]220号（经媒体转录），待官网核实",
+              "notes": "山体中有大沙河故道遗址",
+              "id": "LH-Z07-B01",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "洗星湾",
+              "full_name": "丽湖校区洗星湾（人工湖）",
+              "aliases": [
+                "人工湖"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "读特新闻《荔园建筑》与深大校发[2019]220号（经媒体转录），待官网核实",
+              "notes": "",
+              "id": "LH-Z07-B02",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "厚德广场",
+              "full_name": "丽湖校区厚德广场",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "深圳本地宝（大草坪），待官网核实",
+              "notes": "待确认",
+              "id": "LH-Z07-B03",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "进德广场",
+              "full_name": "丽湖校区进德广场",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "深大校发[2019]220号（经媒体转录），待官网核实",
+              "notes": "待确认",
+              "id": "LH-Z07-B04",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "修业广场",
+              "full_name": "丽湖校区修业广场",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "深大校发[2019]220号（经媒体转录），待官网核实",
+              "notes": "待确认",
+              "id": "LH-Z07-B05",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "大沙河",
+              "full_name": "大沙河景观带（穿校而过）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "深圳本地宝，待官网核实",
+              "notes": "待确认",
+              "id": "LH-Z07-B06",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "上弦桥",
+              "full_name": "丽湖校区上弦桥（跨大沙河车行桥）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "维基百科镜像站点“深圳大学丽湖校区”条目：大沙河上共两座车行桥（上弦桥、下弦桥）与一座景观桥（和弦桥）（非学校官网，待核）",
+              "notes": "桥位与两岸落点待核",
+              "id": "LH-Z07-B07",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "下弦桥",
+              "full_name": "丽湖校区下弦桥（跨大沙河车行桥）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "维基百科镜像站点“深圳大学丽湖校区”条目（非学校官网，待核）",
+              "notes": "桥位与两岸落点待核",
+              "id": "LH-Z07-B08",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "和弦桥",
+              "full_name": "丽湖校区和弦桥（跨大沙河景观桥）",
+              "aliases": [],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": false,
+              "source": "维基百科镜像站点“深圳大学丽湖校区”条目与读特新闻《荔园建筑》（非学校官网，待核）",
+              "notes": "桥位与两岸落点待核",
+              "id": "LH-Z07-B09",
+              "zone": "景观与公共区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z07"
+        },
+        {
+          "name": "校门区",
+          "aliases": [],
+          "buildings": [
+            {
+              "name": "惟新门",
+              "full_name": "丽湖校区惟新门（正门）",
+              "aliases": [
+                "正门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原正门改名惟新门",
+              "notes": "",
+              "id": "LH-Z08-B01",
+              "zone": "校门区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "惟文门",
+              "full_name": "丽湖校区惟文门（北门）",
+              "aliases": [
+                "北门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原北门改名惟文门",
+              "notes": "",
+              "id": "LH-Z08-B02",
+              "zone": "校门区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "惟理门",
+              "full_name": "丽湖校区惟理门（南门）",
+              "aliases": [
+                "南门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原南门改名惟理门",
+              "notes": "",
+              "id": "LH-Z08-B03",
+              "zone": "校门区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "惟艺门",
+              "full_name": "丽湖校区惟艺门（东门）",
+              "aliases": [
+                "东门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原东门改名惟艺门",
+              "notes": "",
+              "id": "LH-Z08-B04",
+              "zone": "校门区",
+              "campus": "丽湖校区"
+            },
+            {
+              "name": "惟品门",
+              "full_name": "丽湖校区惟品门（西门）",
+              "aliases": [
+                "西门"
+              ],
+              "floors": [],
+              "floors_note": "不适用",
+              "verified": true,
+              "source": "深大校发[2019]220号：原西门改名惟品门",
+              "notes": "",
+              "id": "LH-Z08-B05",
+              "zone": "校门区",
+              "campus": "丽湖校区"
+            }
+          ],
+          "code": "LH-Z08"
+        }
+      ],
+      "code": "LH"
+    }
+  ],
+  "spatial": {
+    "graph_file": "knowledge/campus_graph.json",
+    "lambda_m": 300,
+    "lambda_note": "地点相似度 spatial = exp(-最短路径距离 / lambda)。lambda=300m 表示相距 300m 时相似度约 0.37，600m 约 0.14。lambda 为项目可配置参数，非学校官方数据。",
+    "normalization": [
+      "1. 全角转半角、去空格与标点；英文转小写。",
+      "2. 去掉前缀「深圳大学」「深大」「荔园」与「粤海校区」「丽湖校区」「后海校区」「西丽校区」等校区词。",
+      "3. 先去校区内建筑别名表精确匹配（同一简称在两校区指不同建筑，必须先定校区）。",
+      "4. 再尝试去掉「楼」「馆」「餐厅」等通名后缀后匹配，仍不命中则按包含关系取最长命中的标准名。",
+      "5. 均不命中视为未知地点，返回 unknown，不猜测归属。"
+    ],
+    "coverage_note": "空间图只覆盖名称与相对位置有公开资料依据的主要建筑；图外地点（如通用指称「食堂」）不做距离推断，匹配时回退原有层级规则。"
+  }
+}

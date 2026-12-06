@@ -148,9 +148,13 @@ def _task_view(db, row) -> dict:
         if match["claim_status"]:
             candidate["claim_status"] = match["claim_status"]
         output.append(candidate)
+    match_count = db.execute(
+        "SELECT COUNT(*) FROM finder_matches WHERE task_id=?", (row["id"],),
+    ).fetchone()[0]
     return {
         "id": row["id"], "status": row["status"], "demo": bool(row["demo"]),
         "draft": json.loads(row["draft"]), "created_at": row["created_at"], "candidates": output,
+        "match_count": match_count,
     }
 
 

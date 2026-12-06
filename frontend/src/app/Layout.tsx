@@ -1,7 +1,5 @@
 import brandLogo from "@/shared/assets/liyuan-logo.png?inline";
 import { useEffect, useRef, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
-import { finder, type FinderConfig } from "@/features/finder/finder";
 import {
   Store,
   Home,
@@ -28,11 +26,6 @@ export function Layout({ dataMode }: LayoutProps) {
   const location = useLocation();
   const { locale, toggleLocale, t } = useI18n();
   const isFullBleed = ["/", "/demo", "/overview"].includes(location.pathname);
-  const { data: finderConfig } = useQuery({
-    queryKey: ["finder-config"],
-    queryFn: () => finder<FinderConfig>("/config"),
-    retry: false,
-  });
 
   const [openMenu, setOpenMenu] = useState<"register" | null>(null);
   const [mobileRegisterSheet, setMobileRegisterSheet] = useState(false);
@@ -253,12 +246,6 @@ export function Layout({ dataMode }: LayoutProps) {
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-            {finderConfig?.demo_enabled && location.pathname !== "/demo" && (
-              <Link to="/demo" target="_blank" rel="noopener" className="btn-secondary rounded-md px-2 py-1.5 text-xs font-medium">
-                {t("课堂演示", "Classroom Demo")}
-              </Link>
-            )}
-
             <button
               type="button"
               onClick={toggleLocale}

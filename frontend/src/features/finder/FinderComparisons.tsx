@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useEffect, useRef, useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useI18n } from "@/shared/i18n";
 import type { BoardItem } from "./FinderBoard";
 import { finder, type Task } from "./finder";
@@ -18,16 +18,27 @@ const button = "btn-secondary rounded-lg px-3 py-1.5 text-xs disabled:opacity-40
 
 export function FinderComparisons({ task, demo }: { task: Task; demo: boolean }) {
   const { t } = useI18n();
+  const queryClient = useQueryClient();
   const [page, setPage] = useState(0);
+  const { id, match_count: matchCount } = task;
+  const previousMatchCount = useRef(matchCount);
   const query = useQuery({
-    queryKey: ["finder-comparisons", demo, task.id, page],
+    queryKey: ["finder-comparisons", demo, id, page],
     queryFn: () => finder<{ items: Comparison[]; total: number }>(
-      `/tasks/${encodeURIComponent(task.id)}/comparisons?demo=${demo}&offset=${page * pageSize}&limit=${pageSize}`,
+      `/tasks/${encodeURIComponent(id)}/comparisons?demo=${demo}&offset=${page * pageSize}&limit=${pageSize}`,
     ),
+    refetchOnMount: "always",
+    refetchOnWindowFocus: true,
   });
 
+  useEffect(() => {
+    if (previousMatchCount.current === matchCount) return;
+    previousMatchCount.current = matchCount;
+    void queryClient.invalidateQueries({ queryKey: ["finder-comparisons", demo, id] });
+  }, [demo, id, matchCount, queryClient]);
+
   return (
-    <section className="space-y-3 border-t border-border px-5 py-4 md:px-6" data-testid="finder-comparisons">
+    <section id="finder-comparisons" tabIndex={-1} className="scroll-mt-16 space-y-3 border-t border-border px-5 py-4 md:px-6" data-testid="finder-comparisons">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 className="text-sm font-semibold text-ink">{t("全部拾物对比", "Compare All Found Items")}</h3>
         <button type="button" className={button} disabled={query.isFetching} onClick={() => void query.refetch()}>

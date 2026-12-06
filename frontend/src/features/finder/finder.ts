@@ -55,6 +55,7 @@ export interface Task {
   demo: boolean;
   created_at: string;
   candidates: Candidate[];
+  match_count: number;
 }
 
 export interface Notice {

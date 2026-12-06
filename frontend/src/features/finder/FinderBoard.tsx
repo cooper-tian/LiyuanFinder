@@ -50,10 +50,15 @@ export function FinderBoard() {
             <button type="button" className={button} aria-pressed={kind === "found"} onClick={() => selectKind("found")}>{t("拾物", "Found")}</button>
             <button type="button" className={button} aria-pressed={kind === "lost"} onClick={() => selectKind("lost")}>{t("失物", "Lost")}</button>
           </div>
-          <Link to="/items" className="text-sm text-primary underline-offset-4 hover:underline">{t("历史物品档案", "Item Archive")}</Link>
+          <div className="flex flex-wrap items-center gap-3">
+            <button type="button" className={button} disabled={query.isFetching} onClick={() => void query.refetch()}>
+              {query.isFetching ? t("更新中…", "Refreshing…") : t("刷新广场", "Refresh Board")}
+            </button>
+            <Link to="/items" className="text-sm text-primary underline-offset-4 hover:underline">{t("历史物品档案", "Item Archive")}</Link>
+          </div>
         </div>
         {query.isPending && <p role="status">{t("正在加载登记…", "Loading reports…")}</p>}
-        {query.isError && <p role="alert">{t("加载失败。", "Loading failed.")} <button className="underline" type="button" onClick={() => void query.refetch()}>{t("重试", "Retry")}</button></p>}
+        {query.isError && <p role="alert">{t("广场加载失败，请刷新重试。", "Could not load the board. Refresh to try again.")}</p>}
         {query.data?.items.length === 0 && <p className="py-6 text-sm text-ink-secondary">{t("暂时没有登记。", "No reports yet.")}</p>}
         {query.data && (
           <>

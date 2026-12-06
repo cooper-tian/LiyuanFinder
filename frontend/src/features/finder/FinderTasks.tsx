@@ -231,6 +231,11 @@ export function FinderTasks({
             )}
           </div>
           <h2 className="mt-3 text-xl font-semibold tracking-[-0.015em] text-ink">{task.draft.title}</h2>
+          {active && (
+            <a href="#finder-comparisons" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-primary hover:underline md:hidden">
+              {t("查看全部拾物对比", "Compare All Found Items")}<ChevronDown size={15} aria-hidden />
+            </a>
+          )}
           {task.draft.description && <p className="mt-1.5 text-sm leading-6 text-ink-secondary">{task.draft.description}</p>}
           {placeText && (
             <p className="mt-2 flex items-start gap-1.5 text-xs text-ink-muted">

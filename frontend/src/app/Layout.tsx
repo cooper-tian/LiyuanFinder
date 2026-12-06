@@ -1,72 +1,36 @@
+import brandLogo from "@/shared/assets/liyuan-logo.png?inline";
 import { useEffect, useRef, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
 import {
   Bell,
-  Bot,
   Home,
-  Search,
   PlusCircle,
   ClipboardList,
-  GitCompareArrows,
-  Play,
-  LogOut,
   Globe,
   Github,
   Mail,
   ChevronDown,
-  ShieldCheck,
-  BarChart3,
-  FlaskConical,
-  Menu,
   X,
 } from "lucide-react";
 import { HandHeart, Package } from "@phosphor-icons/react";
 import { AnimatePresence, m } from "motion/react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
-import { finder, type FinderConfig } from "@/features/finder/finder";
-import { fetchBootstrap } from "@/shared/api/queries";
 import { PageTransition, SPRING_INDICATOR } from "@/shared/components/MotionPrimitives";
 import { useI18n } from "@/shared/i18n";
 import { cn } from "@/shared/lib/format";
 
 interface LayoutProps {
   dataMode: "formal" | "test";
-  accessRequired: boolean;
-  onLogout: () => void;
 }
 
-export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
+export function Layout({ dataMode }: LayoutProps) {
   const location = useLocation();
   const { locale, toggleLocale, t } = useI18n();
-  const isFullBleed = ["/", "/demo", "/overview"].includes(location.pathname);
+  const isFullBleed = ["/", "/overview"].includes(location.pathname);
 
-  const { data: bootstrap } = useQuery({
-    queryKey: ["bootstrap"],
-    queryFn: ({ signal }) => fetchBootstrap(signal),
-    staleTime: 60_000,
-  });
-
-  const { data: config } = useQuery({
-    queryKey: ["finder-config"],
-    queryFn: () => finder<FinderConfig>("/config"),
-    retry: false,
-  });
-  const moreLinks = [
-    ...(config?.demo_enabled ? [{ to: "/demo", label: t("AirPods 课堂演示", "AirPods Demo"), Icon: Play }] : []),
-    { to: "/?view=notifications", label: t("站内消息", "Notices"), Icon: Bell },
-    { to: "/claim", label: t("历史拾物认领", "Archive Claims"), Icon: ShieldCheck },
-    { to: "/matching", label: t("历史物品匹配", "Archive Matching"), Icon: GitCompareArrows },
-    ...(bootstrap?.capabilities?.llm?.configured ? [{ to: "/agent", label: t("智能助手", "Assistant"), Icon: Bot }] : []),
-    { to: "/analytics", label: t("登记统计快照", "Analytics Snapshot"), Icon: BarChart3 },
-    { to: "/experiments", label: t("算法实验对比", "Algorithm Benchmarks"), Icon: FlaskConical },
-  ];
-
-  const [openMenu, setOpenMenu] = useState<"register" | "course" | "mobileMore" | null>(null);
+  const [openMenu, setOpenMenu] = useState<"register" | null>(null);
   const [mobileRegisterSheet, setMobileRegisterSheet] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const registerBtnRef = useRef<HTMLButtonElement>(null);
-  const courseBtnRef = useRef<HTMLButtonElement>(null);
-  const mobileMoreBtnRef = useRef<HTMLButtonElement>(null);
   const mobileRegisterBtnRef = useRef<HTMLButtonElement>(null);
   const sheetFirstLinkRef = useRef<HTMLAnchorElement>(null);
 
@@ -104,14 +68,8 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
           setMobileRegisterSheet(false);
           mobileRegisterBtnRef.current?.focus();
         } else if (openMenu) {
-          const targetRef =
-            openMenu === "register"
-              ? registerBtnRef
-              : openMenu === "course"
-                ? courseBtnRef
-                : mobileMoreBtnRef;
           setOpenMenu(null);
-          targetRef.current?.focus();
+          registerBtnRef.current?.focus();
         }
       }
     }
@@ -128,17 +86,15 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
   const activeKind = location.pathname === "/" ? (search.get("kind") === "found" ? "found" : "lost") : null;
   const isRegisterActive = location.pathname === "/" && !view;
   const isHomeActive = isRegisterActive && !search.has("kind");
-  const isMoreActive =
-    moreLinks.some(({ to }) => (to.includes("?") ? false : to === location.pathname)) ||
-    view === "notifications";
   const kindQuery = location.pathname === "/" && search.get("kind") === "found" ? "&kind=found" : "";
   const personalLinks = [
     { to: "/?view=tasks" + kindQuery, current: view === "tasks" || view === "map", label: t("我的寻物", "My Searches"), Icon: ClipboardList },
     { to: "/?view=found" + kindQuery, current: view === "found", label: t("我的拾物", "My Reports"), Icon: Package },
   ];
 
+  const notices = { to: "/?view=notifications" + kindQuery, current: view === "notifications", label: t("站内消息", "Notices") };
+
   const footerLinks = [
-    { to: "/items", label: t("历史物品档案", "Item Archive") },
     { to: "/?kind=lost", label: t("失物登记", "Report Lost") },
     { to: "/?kind=found", label: t("拾物登记", "Report Found") },
     { to: "/?view=tasks" + kindQuery, label: t("我的寻物", "My Searches") },
@@ -146,36 +102,9 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
     { to: "/?view=notifications" + kindQuery, label: t("站内消息", "Notices") },
   ];
 
-  function renderMoreLinks(mobile: boolean) {
-    return moreLinks.map(({ to, label, Icon }) => {
-      const active = to === "/?view=notifications" ? view === "notifications" : location.pathname === to;
-      return (
-        <Link
-          key={to}
-          to={to}
-          role="menuitem"
-          aria-current={active ? "page" : undefined}
-          target={to === "/demo" && location.pathname !== "/demo" ? "_blank" : undefined}
-          rel={to === "/demo" ? "noopener" : undefined}
-          onClick={() => setOpenMenu(null)}
-          className={cn(
-            "flex items-center gap-2.5 rounded-md px-3 text-xs transition-colors",
-            active
-              ? "bg-[#F9F0F2] font-semibold text-[#7A1B33]"
-              : "text-[#18181B] hover:bg-[#F9F9F8]",
-            mobile ? "min-h-10" : "py-2",
-          )}
-        >
-          <Icon className="h-4 w-4 shrink-0 text-[#7A1B33]" />
-          <span>{label}</span>
-        </Link>
-      );
-    });
-  }
-
   return (
     <div className="flex min-h-screen flex-col bg-[#F9F9F8] pb-20 md:pb-0">
-      {/* 顶栏：2px 酒红建筑眉线 + 纯白毛玻璃导航 + 课程展示折叠 + 语言切换 */}
+      {/* 顶栏：2px 酒红建筑眉线 + 纯白毛玻璃导航 + 课堂演示直达 + 语言切换 */}
       <header
         ref={headerRef}
         className="sticky top-0 z-30 border-t-2 border-b border-t-[#7A1B33] border-b-[#E6E6E4] bg-white/95 backdrop-blur-md"
@@ -184,7 +113,7 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
           <div className="flex min-w-0 items-center gap-4 lg:gap-6">
             <NavLink to="/" className="flex shrink-0 items-center gap-2">
               <img
-                src="/assets/logo-mark.webp"
+                src={brandLogo}
                 alt={t("荔园寻物通", "LiyuanFinder")}
                 className="h-7 w-7 rounded object-contain"
               />
@@ -200,31 +129,6 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
 
             {/* 桌面主导航 */}
             <nav className="hidden h-14 items-center gap-1 md:flex" aria-label={t("主导航", "Main navigation")}>
-              <NavLink
-                to="/items"
-                className={({ isActive }) =>
-                  cn(
-                    "relative flex h-14 items-center whitespace-nowrap px-2.5 text-[13.5px] transition-colors",
-                    isActive
-                      ? "font-semibold text-[#7A1B33]"
-                      : "text-[#52525B] hover:text-[#18181B]",
-                  )
-                }
-              >
-                {({ isActive }) => (
-                  <>
-                    <span>{t("历史档案", "Item Archive")}</span>
-                    {isActive && (
-                      <m.span
-                        layoutId="top-nav-indicator"
-                        transition={SPRING_INDICATOR}
-                        className="absolute bottom-0 left-2 right-2 h-[2px] rounded-full bg-[#7A1B33]"
-                      />
-                    )}
-                  </>
-                )}
-              </NavLink>
-
               {/* 登记物品双入口下拉 */}
               <div className="relative flex h-14 items-center">
                 <button
@@ -316,7 +220,7 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
                 </AnimatePresence>
               </div>
 
-              {personalLinks.map(({ to, current, label }) => (
+              {[...personalLinks, notices].map(({ to, current, label }) => (
                 <Link
                   key={to}
                   to={to}
@@ -340,46 +244,6 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-            {/* 桌面更多菜单 */}
-            <div className="relative hidden md:block">
-              <button
-                ref={courseBtnRef}
-                type="button"
-                aria-haspopup="menu"
-                aria-expanded={openMenu === "course"}
-                onClick={() => setOpenMenu((m) => (m === "course" ? null : "course"))}
-                className={cn(
-                  "flex h-8 items-center gap-1 whitespace-nowrap rounded-md px-2.5 text-xs transition-colors",
-                  isMoreActive
-                    ? "bg-[#F9F0F2] font-semibold text-[#7A1B33]"
-                    : "text-[#52525B] hover:bg-[#F4F4F5] hover:text-[#18181B]",
-                )}
-              >
-                <span>{t("更多", "More")}</span>
-                <ChevronDown
-                  className={cn(
-                    "h-3.5 w-3.5 transition-transform",
-                    openMenu === "course" && "rotate-180",
-                  )}
-                />
-              </button>
-
-              <AnimatePresence>
-                {openMenu === "course" && (
-                  <m.div
-                    initial={{ opacity: 0, y: -4, scale: 0.98 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -4, scale: 0.98 }}
-                    transition={{ duration: 0.15, ease: [0.22, 1, 0.36, 1] }}
-                    role="menu"
-                    aria-label={t("更多入口", "More links")}
-                    className="surface-elevated absolute right-0 top-10 z-40 w-52 rounded-xl border border-[#E6E6E4] bg-white p-1.5"
-                  >
-                    {renderMoreLinks(false)}
-                  </m.div>
-                )}
-              </AnimatePresence>
-            </div>
 
             <button
               type="button"
@@ -391,51 +255,7 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
               <span>{locale === "zh" ? "EN" : "中文"}</span>
             </button>
 
-            {accessRequired && (
-              <button
-                type="button"
-                onClick={onLogout}
-                className="btn-secondary flex h-8 items-center gap-1 rounded-md px-2.5 text-xs font-medium"
-              >
-                <LogOut className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">{t("退出", "Sign out")}</span>
-              </button>
-            )}
 
-            {/* 移动端更多菜单 */}
-            <div className="relative md:hidden">
-              <button
-                ref={mobileMoreBtnRef}
-                type="button"
-                aria-haspopup="menu"
-                aria-label={t("打开更多菜单", "Open menu")}
-                aria-expanded={openMenu === "mobileMore"}
-                onClick={() => setOpenMenu((m) => (m === "mobileMore" ? null : "mobileMore"))}
-                className="btn-secondary flex h-9 w-9 items-center justify-center rounded-md"
-              >
-                {openMenu === "mobileMore" ? (
-                  <X className="h-4 w-4" />
-                ) : (
-                  <Menu className="h-4 w-4" />
-                )}
-              </button>
-
-              <AnimatePresence>
-                {openMenu === "mobileMore" && (
-                  <m.div
-                    initial={{ opacity: 0, y: -4, scale: 0.98 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -4, scale: 0.98 }}
-                    transition={{ duration: 0.15, ease: [0.22, 1, 0.36, 1] }}
-                    role="menu"
-                    aria-label={t("更多入口", "More links")}
-                    className="surface-elevated absolute right-0 top-11 z-40 w-52 rounded-xl border border-[#E6E6E4] bg-white p-1.5"
-                  >
-                    {renderMoreLinks(true)}
-                  </m.div>
-                )}
-              </AnimatePresence>
-            </div>
           </div>
         </div>
       </header>
@@ -481,7 +301,7 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
 
             <div className="flex flex-wrap items-center gap-4 text-xs text-[#A1A1AA]">
               <a
-                href="https://github.com/QintaoLi/LiyuanFinder"
+                href="https://github.com/cooper-tian/LiyuanFinder"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 transition-colors hover:text-white"
@@ -609,23 +429,18 @@ export function Layout({ dataMode, accessRequired, onLogout }: LayoutProps) {
           <span>{t("首页", "Home")}</span>
         </Link>
 
-        <NavLink
-          to="/items"
-          className={({ isActive }) =>
-            cn(
-              "relative flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] transition-colors",
-              isActive ? "font-semibold text-[#7A1B33]" : "text-[#71717A]",
-            )
-          }
-        >
-          {({ isActive }) => (
-            <>
-              {isActive && <span className="absolute top-0 h-[2px] w-6 rounded-full bg-[#7A1B33]" aria-hidden />}
-              <Search className="h-[18px] w-[18px]" />
-              <span>{t("档案", "Archive")}</span>
-            </>
+        <Link
+          to={notices.to}
+          aria-current={notices.current ? "page" : undefined}
+          className={cn(
+            "relative flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] transition-colors",
+            notices.current ? "font-semibold text-[#7A1B33]" : "text-[#71717A]",
           )}
-        </NavLink>
+        >
+          {notices.current && <span className="absolute top-0 h-[2px] w-6 rounded-full bg-[#7A1B33]" aria-hidden />}
+          <Bell className="h-[18px] w-[18px]" />
+          <span>{notices.label}</span>
+        </Link>
 
         <button
           ref={mobileRegisterBtnRef}

@@ -22,14 +22,13 @@
 ```sh
 umask 077
 cp .env.nas.example .env    # 仅首次；已有 .env 时保留并逐项补齐
-openssl rand -hex 16       # 生成独立的访问口令
 openssl rand -hex 32       # 生成独立的会话密钥
 ```
 
 | 参数 | 怎么填 |
 | --- | --- |
-| `APP_ACCESS_PASSWORD` | 使用第一条随机值，仅给参加测试的人，公开模式要求至少 16 个字符。 |
-| `APP_SESSION_SECRET` | 使用第二条随机值，至少 32 个字符。更新和迁移时保留原值，换值会使已有会话失效，浏览器可能无法回查先前记录。 |
+| `APP_ACCESS_PASSWORD` | 填写自己的访问口令，至少 4 个字符，可以使用四位数字。 |
+| `APP_SESSION_SECRET` | 使用上述命令生成随机值，至少 32 个字符。更新和迁移时保留原值，换值会使已有会话失效，浏览器可能无法回查先前记录。 |
 | `CLOUDFLARE_TUNNEL_TOKEN` | 控制台提供的连接令牌，只放在 NAS 的私有 `.env`。 |
 | `LIYUAN_FINDER_DEMO` | 默认 0，课堂确实需要 AirPods 演示时改为 1。 |
 | `LIYUAN_FINDER_ENABLE_CLOUD` 和百炼变量 | 默认关闭。待站点可访问后，按需设为 1，填 `DASHSCOPE_API_KEY`、地域与可选工作空间。浏览器仍需用户同意。 |

@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { AnimatePresence, m } from "motion/react";
 import { useQueryClient } from "@tanstack/react-query";
+import { FinderComparisons } from "./FinderComparisons";
 import { Link } from "react-router-dom";
 import { useI18n } from "@/shared/i18n";
 import { errorMessage, finder, formatTime, type Candidate, type Notice, type Place, type Task } from "./finder";
@@ -230,6 +231,11 @@ export function FinderTasks({
             )}
           </div>
           <h2 className="mt-3 text-xl font-semibold tracking-[-0.015em] text-ink">{task.draft.title}</h2>
+          {active && (
+            <a href="#finder-comparisons" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-primary hover:underline md:hidden">
+              {t("查看全部拾物对比", "Compare All Found Items")}<ChevronDown size={15} aria-hidden />
+            </a>
+          )}
           {task.draft.description && <p className="mt-1.5 text-sm leading-6 text-ink-secondary">{task.draft.description}</p>}
           {placeText && (
             <p className="mt-2 flex items-start gap-1.5 text-xs text-ink-muted">
@@ -286,6 +292,7 @@ export function FinderTasks({
               return (
                 <m.article
                   key={candidate.found_id}
+                  id={"finder-candidate-" + candidate.found_id}
                   data-testid="finder-candidate"
                   initial={{ opacity: 0, y: 8 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -424,6 +431,10 @@ export function FinderTasks({
             })}
           </div>
         </div>
+
+        {active && (
+          <FinderComparisons key={task.id} task={task} demo={demo} />
+        )}
 
         {active && (
           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border px-5 py-3.5 md:px-6">

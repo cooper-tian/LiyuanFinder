@@ -12,7 +12,7 @@ from uuid import uuid4
 from common import BusinessError
 
 from ..config import BASE_DIR, get_data_mode
-from .finder_domain import DEMO_QUESTION, demo_distractor, legacy_candidates, now, score_candidate
+from .finder_domain import DEMO_QUESTION, demo_distractor, draft_place_ids, legacy_candidates, now, places, score_candidate
 
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS finder_extractions (
@@ -148,9 +148,13 @@ def _task_view(db, row) -> dict:
         if match["claim_status"]:
             candidate["claim_status"] = match["claim_status"]
         output.append(candidate)
+    match_count = db.execute(
+        "SELECT COUNT(*) FROM finder_matches WHERE task_id=?", (row["id"],),
+    ).fetchone()[0]
     return {
         "id": row["id"], "status": row["status"], "demo": bool(row["demo"]),
         "draft": json.loads(row["draft"]), "created_at": row["created_at"], "candidates": output,
+        "match_count": match_count,
     }
 
 
@@ -244,6 +248,62 @@ def tasks(owner: str, demo: bool) -> list[dict]:
             (owner, demo),
         )
         return [_task_view(db, row) for row in rows]
+
+
+def _card(draft: dict, record_id: str, created_at: str = "") -> dict:
+    campuses = list(dict.fromkeys(
+        [point["campus"] for point in draft.get("geo_points", [])]
+        or [places()[key]["campus"] for key in draft_place_ids(draft) if key in places()]
+    ))
+    return {
+        "id": record_id, "title": draft["title"], "category": draft["category"],
+        "campus": " / ".join(campuses), "created_at": created_at,
+    }
+
+
+def board(kind: str, offset: int, limit: int) -> dict:
+    # Only active searches and current, non-demo found reports are listed.
+    table = "finder_tasks" if kind == "lost" else "finder_found"
+    status_filter = " AND status='active'" if kind == "lost" else ""
+    with store() as db:
+        rows = db.execute(
+            f"SELECT id, draft, created_at FROM {table} WHERE demo=0{status_filter} "
+            "ORDER BY created_at DESC, rowid DESC LIMIT ? OFFSET ?", (limit + 1, offset),
+        ).fetchall()
+    return {
+        "items": [_card(json.loads(row["draft"]), row["id"], row["created_at"]) for row in rows[:limit]],
+        "has_more": len(rows) > limit,
+    }
+
+
+def comparisons(owner: str, demo: bool, task_id: str, offset: int, limit: int) -> dict:
+    with store() as db:
+        task = _owned_task(db, owner, demo, task_id)
+        if task["status"] != "active":
+            raise BusinessError("item_not_claimable", "寻物任务已结束。")
+        if demo:
+            rows = db.execute("SELECT id, draft, embedding, sample FROM finder_found WHERE demo=1 AND owner=?", (owner,))
+        else:
+            rows = db.execute("SELECT id, draft, embedding, sample FROM finder_found WHERE demo=0")
+        candidates = [_parse(row) for row in rows]
+        saved_ids = {row["found_id"] for row in db.execute(
+            "SELECT found_id FROM finder_matches WHERE task_id=?", (task_id,),
+        )}
+    if not demo:
+        candidates.extend(legacy_candidates())
+
+    lost = _parse(task)
+    ranked = []
+    for candidate in candidates:
+        result = score_candidate(lost, candidate, include_all=True)
+        ranked.append({
+            **_card(candidate["draft"], candidate["id"]),
+            "score": result["score"], "coverage": result["coverage"],
+            "evidence": result["evidence"], "conflicts": result["conflicts"],
+            "matched": candidate["id"] in saved_ids, "recommended": result["recommended"],
+        })
+    ranked.sort(key=lambda item: (-item["score"], -item["coverage"], item["id"]))
+    return {"items": ranked[offset:offset + limit], "total": len(ranked)}
 
 
 def notifications(owner: str, demo: bool) -> list[dict]:

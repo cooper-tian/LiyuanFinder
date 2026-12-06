@@ -1,7 +1,7 @@
 import brandLogo from "@/shared/assets/liyuan-logo.png?inline";
 import { useEffect, useRef, useState } from "react";
 import {
-  Bell,
+  Store,
   Home,
   PlusCircle,
   ClipboardList,
@@ -25,7 +25,7 @@ interface LayoutProps {
 export function Layout({ dataMode }: LayoutProps) {
   const location = useLocation();
   const { locale, toggleLocale, t } = useI18n();
-  const isFullBleed = ["/", "/overview"].includes(location.pathname);
+  const isFullBleed = ["/", "/demo", "/overview"].includes(location.pathname);
 
   const [openMenu, setOpenMenu] = useState<"register" | null>(null);
   const [mobileRegisterSheet, setMobileRegisterSheet] = useState(false);
@@ -92,9 +92,11 @@ export function Layout({ dataMode }: LayoutProps) {
     { to: "/?view=found" + kindQuery, current: view === "found", label: t("我的拾物", "My Reports"), Icon: Package },
   ];
 
+  const square = { to: "/square", current: location.pathname === "/square", label: t("物品广场", "Item Board") };
   const notices = { to: "/?view=notifications" + kindQuery, current: view === "notifications", label: t("站内消息", "Notices") };
 
   const footerLinks = [
+    { to: square.to, label: square.label },
     { to: "/?kind=lost", label: t("失物登记", "Report Lost") },
     { to: "/?kind=found", label: t("拾物登记", "Report Found") },
     { to: "/?view=tasks" + kindQuery, label: t("我的寻物", "My Searches") },
@@ -220,7 +222,7 @@ export function Layout({ dataMode }: LayoutProps) {
                 </AnimatePresence>
               </div>
 
-              {[...personalLinks, notices].map(({ to, current, label }) => (
+              {[square, ...personalLinks, notices].map(({ to, current, label }) => (
                 <Link
                   key={to}
                   to={to}
@@ -244,7 +246,6 @@ export function Layout({ dataMode }: LayoutProps) {
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-
             <button
               type="button"
               onClick={toggleLocale}
@@ -430,16 +431,16 @@ export function Layout({ dataMode }: LayoutProps) {
         </Link>
 
         <Link
-          to={notices.to}
-          aria-current={notices.current ? "page" : undefined}
+          to={square.to}
+          aria-current={square.current ? "page" : undefined}
           className={cn(
             "relative flex min-h-[54px] flex-col items-center justify-center gap-0.5 text-[11px] transition-colors",
-            notices.current ? "font-semibold text-[#7A1B33]" : "text-[#71717A]",
+            square.current ? "font-semibold text-[#7A1B33]" : "text-[#71717A]",
           )}
         >
-          {notices.current && <span className="absolute top-0 h-[2px] w-6 rounded-full bg-[#7A1B33]" aria-hidden />}
-          <Bell className="h-[18px] w-[18px]" />
-          <span>{notices.label}</span>
+          {square.current && <span className="absolute top-0 h-[2px] w-6 rounded-full bg-[#7A1B33]" aria-hidden />}
+          <Store className="h-[18px] w-[18px]" />
+          <span>{t("广场", "Board")}</span>
         </Link>
 
         <button

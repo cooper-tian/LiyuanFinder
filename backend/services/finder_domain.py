@@ -263,8 +263,19 @@ def graph_route(left_name: str, right_name: str, campus: str) -> dict:
     return shortest_path(left_name, right_name, campus)
 
 
+def draft_place_ids(draft: dict) -> list[str]:
+    if draft["place_ids"]:
+        return draft["place_ids"]
+    return list(dict.fromkeys(
+        place_id
+        for point in draft.get("geo_points", [])
+        if point["source"] == "amap_poi"
+        for place_id in _location_hits(f"{point['campus']} {point['name']}")
+    ))
+
+
 def matching_locations(draft: dict) -> list[dict | None]:
-    explicit = [places()[key] for key in draft["place_ids"] if key in places()]
+    explicit = [places()[key] for key in draft_place_ids(draft) if key in places()]
     selected = {entry["name"]: entry for entry in explicit}
     if draft["spatial_type"] == "route":
         nodes = load_graph()["nodes"]
@@ -303,10 +314,11 @@ def _vector_evidence(lost: dict, found: dict) -> tuple[float | None, str]:
     return None, ""
 
 
-def score_candidate(lost: dict, candidate: dict) -> dict | None:
+def score_candidate(lost: dict, candidate: dict, *, include_all: bool = False) -> dict | None:
     draft = lost["draft"]
     found = candidate["draft"]
-    found_location = next((places()[key] for key in found["place_ids"] if key in places()), None)
+    found_ids = draft_place_ids(found)
+    found_location = next((places()[key] for key in found_ids if key in places()), None)
     right = candidate.get("record") or matcher_record(found, found_location)
     result = max(
         (
@@ -315,11 +327,16 @@ def score_candidate(lost: dict, candidate: dict) -> dict | None:
         ),
         key=lambda match: match["score"],
     )
-    if result["excluded"] or result["conflicts"]["category"]:
+    blocking_conflict = result["excluded"] or result["conflicts"]["category"]
+    if blocking_conflict and not include_all:
         return None
     score = result["score"]
     real_location = distance_evidence(draft, found)
     conflicts = ["双方品牌或型号存在冲突"] if result["conflicts"]["brand"] else []
+    if result["excluded"]:
+        conflicts.append("拾取时间明显早于遗失时间。")
+    if result["conflicts"]["category"]:
+        conflicts.append("双方物品类别不同。")
     evidence = [
         item["reason"] for dimension, item in result["breakdown"].items()
         if dimension != "description" and (dimension != "location" or real_location is None)
@@ -356,11 +373,26 @@ def score_candidate(lost: dict, candidate: dict) -> dict | None:
     if vector is not None and not description:
         coverage += WEIGHTS["description"] / sum(v for k, v in WEIGHTS.items() if k != "image")
     coverage = min(1, coverage)
-    if score < 52 or coverage < .60:
+    # Nearby pins and the same specific item type can be enough when the
+    # user only supplied a short description and left the time/brand blank.
+    left_type = matcher_record(draft, None)["subcategory"]
+    right_type = matcher_record(found, None)["subcategory"]
+    same_place = (real_location[0] >= .80 if real_location is not None
+                  else bool(set(draft_place_ids(draft)).intersection(found_ids)))
+    color = result["breakdown"].get("color")
+    local_match = (
+        left_type and left_type == right_type and same_place and not conflicts
+        and (color is None or color["similarity"] >= .25) and score >= 45 and coverage >= .50
+    )
+    recommended = not blocking_conflict and (bool(local_match) or (score >= 52 and coverage >= .60))
+    if not recommended and not include_all:
         return None
+    if local_match and (score < 52 or coverage < .60):
+        evidence.append("物品细类相同，两个地点相同或相近，建议优先核对。")
     return {
         "found_id": candidate["id"], "draft": found, "image": candidate.get("image", ""),
-        "score": min(100, round(score, 2)), "coverage": round(coverage, 4),
+        "score": 0 if blocking_conflict else max(0, min(100, round(score, 2))),
+        "coverage": round(coverage, 4), "recommended": recommended,
         "evidence": evidence, "conflicts": conflicts, "legacy_claimable": bool(candidate.get("record")),
         "claim_question": DEMO_QUESTION if candidate.get("sample") else "",
     }

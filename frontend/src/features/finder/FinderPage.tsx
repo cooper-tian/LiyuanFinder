@@ -179,6 +179,8 @@ export function FinderPage({ demo = false }: { demo?: boolean }) {
     void queryClient.invalidateQueries({ queryKey: ["finder-found", demo] });
     void queryClient.invalidateQueries({ queryKey: ["finder-tasks", demo] });
     void queryClient.invalidateQueries({ queryKey: ["finder-notices", demo] });
+    void queryClient.invalidateQueries({ queryKey: ["finder-comparisons", demo] });
+    if (!demo) void queryClient.invalidateQueries({ queryKey: ["finder-board"] });
   }
 
   function clearDraft() {
@@ -322,7 +324,7 @@ export function FinderPage({ demo = false }: { demo?: boolean }) {
         switchPanel("found");
         setFeedback(
           (saved.notified > 0
-            ? t(`拾物已登记，已通知 ${saved.notified} 位可能的失主。`, `Found item saved. ${saved.notified} possible owner(s) notified.`)
+            ? t(`拾物已登记，已为 ${saved.notified} 个寻物任务生成匹配提醒。`, `Found item saved. ${saved.notified} search task(s) notified.`)
             : t("拾物已登记，暂未匹配到寻物任务。", "Found item saved. No matching search task yet.")) +
           (saved.matching_fallback
             ? t(" 向量服务不可用，本次使用本地匹配。", " Embeddings unavailable; using local matching.")
@@ -346,6 +348,7 @@ export function FinderPage({ demo = false }: { demo?: boolean }) {
     void run("close", async () => {
       await finder("/tasks/" + id + "/close", { demo });
       await tasks.refetch();
+      if (!demo) void queryClient.invalidateQueries({ queryKey: ["finder-board"] });
       setFeedback(t("任务已结束，不再参与匹配。", "Task closed; matching stopped."));
     });
   }
@@ -916,6 +919,11 @@ export function FinderPage({ demo = false }: { demo?: boolean }) {
                     </label>
                   </div>
 
+                  {!demo && (
+                    <p className="px-5 pb-3 text-xs text-ink-secondary md:px-6">
+                      {t("广场会显示物品名称、类别、校区和登记时间。请勿在名称里填写联系方式或核验暗记。", "The board shows the item name, category, campus and report time. Keep contact details and ownership clues out of the name.")}
+                    </p>
+                  )}
                   <div className="flex flex-col gap-4 border-t border-border bg-canvas/60 px-5 py-4 md:flex-row md:items-center md:justify-between md:px-6">
                     <div className="flex min-w-0 items-start gap-2 text-xs text-ink-secondary">
                       <MapPin size={14} className="mt-0.5 shrink-0 text-primary" />

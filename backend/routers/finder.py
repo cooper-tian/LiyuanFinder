@@ -285,6 +285,24 @@ def list_tasks(request: Request, response: Response, demo: bool = False) -> dict
     return {"tasks": store.tasks(get_or_create_sid(request, response), demo)}
 
 
+@router.get("/board")
+def public_board(
+    kind: Literal["lost", "found"] = "found",
+    offset: int = Query(default=0, ge=0),
+    limit: int = Query(default=12, ge=1, le=30),
+) -> dict:
+    return store.board(kind, offset, limit)
+
+
+@router.get("/tasks/{task_id}/comparisons")
+def compare_found(
+    task_id: str, request: Request, response: Response, demo: bool = False,
+    offset: int = Query(default=0, ge=0), limit: int = Query(default=12, ge=1, le=30),
+) -> dict:
+    _demo_available(demo)
+    return store.comparisons(get_or_create_sid(request, response), demo, task_id, offset, limit)
+
+
 @router.get("/notifications")
 def list_notifications(request: Request, response: Response, demo: bool = False) -> dict:
     _demo_available(demo)

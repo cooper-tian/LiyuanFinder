@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { AnimatePresence, m } from "motion/react";
 import { useQueryClient } from "@tanstack/react-query";
+import { FinderComparisons } from "./FinderComparisons";
 import { Link } from "react-router-dom";
 import { useI18n } from "@/shared/i18n";
 import { errorMessage, finder, formatTime, type Candidate, type Notice, type Place, type Task } from "./finder";
@@ -286,6 +287,7 @@ export function FinderTasks({
               return (
                 <m.article
                   key={candidate.found_id}
+                  id={"finder-candidate-" + candidate.found_id}
                   data-testid="finder-candidate"
                   initial={{ opacity: 0, y: 8 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -424,6 +426,10 @@ export function FinderTasks({
             })}
           </div>
         </div>
+
+        {active && (
+          <FinderComparisons key={task.id} task={task} demo={demo} />
+        )}
 
         {active && (
           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border px-5 py-3.5 md:px-6">

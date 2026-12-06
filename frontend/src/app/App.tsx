@@ -9,6 +9,7 @@ import { AccessGate } from "@/features/auth/AccessGate";
 import { Layout } from "@/app/Layout";
 import { HomePage } from "@/features/home/HomePage";
 import { FinderPage } from "@/features/finder/FinderPage";
+import { FinderBoard } from "@/features/finder/FinderBoard";
 import { ItemsHallPage } from "@/features/items/ItemsHallPage";
 import { ClaimCenterPage } from "@/features/claim/ClaimCenterPage";
 import { useI18n } from "@/shared/i18n";
@@ -116,7 +117,7 @@ export function App() {
               }
             >
               <Route index element={<FinderPage key="formal" />} />
-              <Route path="/demo" element={<Navigate to="/" replace />} />
+              <Route path="/demo" element={<FinderPage key="demo" demo />} />
               <Route path="/finder" element={<Navigate to="/" replace />} />
               <Route path="/overview" element={<HomePage />} />
               <Route
@@ -127,6 +128,7 @@ export function App() {
                   </Suspense>
                 }
               />
+              <Route path="/square" element={<FinderBoard />} />
               <Route path="/items" element={<ItemsHallPage />} />
               <Route path="/register/lost" element={<Navigate to="/?kind=lost" replace />} />
               <Route path="/register/found" element={<Navigate to="/?kind=found" replace />} />

@@ -164,7 +164,7 @@ export function LiveFinderMap(props: Props) {
         scrollWheel: false,
       });
       mapRef.current = { map, sdk };
-      timer = window.setTimeout(() => state.current.props.onUnavailable("高德底图加载超时。"), 12000);
+      timer = window.setTimeout(() => state.current.props.onUnavailable("高德地图加载超时。"), 12000);
       map.on("complete", () => {
         clearTimeout(timer);
         if (!disposed) setReady(true);
@@ -455,7 +455,7 @@ export function LiveFinderMap(props: Props) {
           </div>
         ) : (
           <div role="status" className="skeleton-shimmer absolute inset-0 grid place-content-center text-xs text-ink-secondary">
-            {t("正在加载高德底图…", "Loading AMap…")}
+            {t("正在加载高德地图…", "Loading AMap…")}
           </div>
         )}
       </div>
@@ -463,7 +463,7 @@ export function LiveFinderMap(props: Props) {
       {/* 底栏说明 + 离线切换 */}
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-ink-muted">
         <p data-testid="amap-source" className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-          <span>{ready ? modeHint : t("正在连接高德底图", "Connecting to AMap")}</span>
+          <span>{ready ? modeHint : t("正在连接高德地图", "Connecting to AMap")}</span>
           <span className="text-border-strong">·</span>
           <span>GCJ-02</span>
           {points.length > 0 && (

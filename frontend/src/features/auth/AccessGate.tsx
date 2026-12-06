@@ -1,3 +1,4 @@
+import brandLogo from "@/shared/assets/liyuan-logo.png?inline";
 import { useState, type FormEvent } from "react";
 import { Globe } from "lucide-react";
 import { apiRequest, ApiError } from "@/shared/api/client";
@@ -44,7 +45,7 @@ export function AccessGate({ onSuccess }: AccessGateProps) {
         <div className="mb-5 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5">
             <img
-              src="/assets/logo-mark.webp"
+              src={brandLogo}
               alt={t("荔园寻物通", "LiyuanFinder")}
               className="h-7 w-7 rounded object-contain"
             />

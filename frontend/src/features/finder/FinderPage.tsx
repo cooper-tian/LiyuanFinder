@@ -383,7 +383,7 @@ export function FinderPage({ demo = false }: { demo?: boolean }) {
           </span>
           {mapFailure && (
             <button type="button" className="font-medium text-primary hover:underline" onClick={() => setMapFailure("")}>
-              {t("重试高德底图", "Retry AMap")}
+              {t("重新加载地图", "Retry AMap")}
             </button>
           )}
         </div>
@@ -647,8 +647,8 @@ export function FinderPage({ demo = false }: { demo?: boolean }) {
                     data-testid="finder-input-text"
                     aria-label={kind === "lost" ? t("描述丢失的物品和经过", "Describe the lost item") : t("描述拾到的物品和地点", "Describe the found item")}
                     placeholder={kind === "lost"
-                      ? t("例如：下午从北图去食堂，回宿舍发现白色 AirPods 不见了，带透明保护壳。", "e.g. Lost white AirPods with a clear case between the North Library and the canteen this afternoon.")
-                      : t("例如：在凯风餐厅门口捡到一个白色耳机盒，带透明保护壳。", "e.g. Found a white earbuds case at the Kaifeng Canteen entrance.")}
+                      ? t("请描述物品特征、遗失时间和可能经过的地点。", "Describe the item, when you lost it and where you went.")
+                      : t("请描述捡到的物品，以及拾取时间和地点。", "Describe the item and when and where you found it.")}
                     value={text}
                     maxLength={1200}
                     disabled={busy || voice.active}
@@ -1033,7 +1033,6 @@ export function FinderPage({ demo = false }: { demo?: boolean }) {
               </p>
               <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
                 <button type="button" className={primary} onClick={() => switchPanel("register", "found")}>{t("登记拾物", "Report Found Item")}</button>
-                {!demo && <Link to="/items" className={ghost}>{t("浏览历史档案", "Browse archive")}</Link>}
               </div>
             </div>
           ) : (

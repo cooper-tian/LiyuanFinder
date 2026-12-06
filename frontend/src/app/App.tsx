@@ -103,12 +103,6 @@ export function App() {
     );
   }
 
-  async function handleLogout() {
-    await apiRequest("/api/auth/logout", { method: "POST" });
-    queryClient.clear();
-    queryClient.invalidateQueries({ queryKey: ["auth-status"] });
-  }
-
   return (
     <LazyMotion features={domMax}>
       <MotionConfig reducedMotion="user">
@@ -118,13 +112,11 @@ export function App() {
               element={
                 <Layout
                   dataMode={auth.data_mode ?? "formal"}
-                  accessRequired={Boolean(auth.access_required)}
-                  onLogout={handleLogout}
                 />
               }
             >
               <Route index element={<FinderPage key="formal" />} />
-              <Route path="/demo" element={<FinderPage key="demo" demo />} />
+              <Route path="/demo" element={<Navigate to="/" replace />} />
               <Route path="/finder" element={<Navigate to="/" replace />} />
               <Route path="/overview" element={<HomePage />} />
               <Route

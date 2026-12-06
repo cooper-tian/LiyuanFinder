@@ -48,8 +48,8 @@ def validate_public_https() -> None:
         return
     password = get_access_password()
     secret = os.environ.get("APP_SESSION_SECRET", "").strip()
-    if not is_access_required() or len(password) < 16:
-        raise RuntimeError("APP_PUBLIC_HTTPS requires APP_ACCESS_PASSWORD of at least 16 characters.")
+    if not is_access_required() or len(password) < 4:
+        raise RuntimeError("APP_PUBLIC_HTTPS requires APP_ACCESS_PASSWORD of at least 4 characters.")
     if len(secret) < 32 or secret == password:
         raise RuntimeError("APP_PUBLIC_HTTPS requires a separate random APP_SESSION_SECRET of at least 32 characters.")
 

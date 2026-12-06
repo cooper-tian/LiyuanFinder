@@ -159,7 +159,6 @@ export function FinderTasks({
           : t("确认失物档案后，系统会比对已有和之后登记的拾物。记录只保存在当前浏览器。", "Confirm a lost-item record to start matching. Records stay in this browser.")}
       >
         {onStartRegister && <button type="button" className={primary} onClick={onStartRegister}>{demo ? t("去载入案例", "Load case") : t("登记失物", "Report Lost Item")}</button>}
-        {!demo && <Link to="/items" className={ghost}>{t("浏览历史档案", "Browse archive")}</Link>}
       </EmptyBlock>
     );
   }
